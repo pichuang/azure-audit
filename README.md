@@ -1,4 +1,4 @@
-# Azure Audit 腳本說明
+# Azure Audit
 
 這個專案提供一支腳本，協助快速蒐集 Azure 安全態勢：包含 Prowler 合規/檢查、Scout Suite 快照、可選的 Nmap/OpenSSL TLS 測試，以及 Trivy 容器弱點掃描。執行後會輸出時間戳記報告目錄，方便後續人工審閱與追蹤。
 
