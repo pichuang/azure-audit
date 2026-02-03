@@ -1,0 +1,28 @@
+$ prowler azure --list-compliance
+                         _
+ _ __  _ __ _____      _| | ___ _ __
+| '_ \| '__/ _ \ \ /\ / / |/ _ \ '__|
+| |_) | | | (_) \ V  V /| |  __/ |
+| .__/|_|  \___/ \_/\_/ |_|\___|_|v5.17.0
+|_| the handy multi-cloud security tool
+
+Date: 2026-02-03 14:34:53
+
+- c5_azure
+- ccc_azure
+- cis_2.0_azure
+- cis_2.1_azure
+- cis_3.0_azure
+- cis_4.0_azure
+- cis_5.0_azure
+- ens_rd2022_azure
+- fedramp_20x_ksi_low_azure
+- iso27001_2022_azure
+- mitre_attack_azure
+- nis2_azure
+- pci_4.0_azure
+- prowler_threatscore_azure
+- rbi_cyber_security_framework_azure
+- soc2_azure
+
+There are 16 available Compliance Frameworks.
