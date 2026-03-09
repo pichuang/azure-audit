@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <!-- Required meta tags -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <style>
+        .read-more {color: #00f;}
+
+        .bg-success-custom {background-color: #98dea7 !important;}
+
+        .bg-danger {background-color: #f28484 !important;}
+    </style>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
+        integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous" />
+    <!-- https://datatables.net/download/index with jQuery, DataTables, Buttons, SearchPanes, and Select //-->
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.datatables.net/v/dt/jqc-1.12.4/dt-1.10.25/b-1.7.1/sp-1.4.0/sl-1.3.3/datatables.min.css" />
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+        integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
+    <style>
+        .show-read-more .more-text {display: none;}
+
+        .dataTable {font-size: 14px;}
+
+        .container-fluid {font-size: 14px;}
+
+        .float-left { float: left !important; max-width: 100%; }
+    </style>
+    <title>Prowler - The Handy Cloud Security Tool</title>
+    </head>
+    <body>
+    <div class="container-fluid">
+        <div class="row mt-3">
+        <div class="col-md-4">
+            <a href="https://github.com/prowler-cloud/prowler/"><img class="float-left card-img-left mt-4 mr-4 ml-4"
+                        src=https://raw.githubusercontent.com/prowler-cloud/prowler/dc7d2d5aeb92fdf12e8604f42ef6472cd3e8e889/docs/img/prowler-logo-black.png
+                        alt="prowler-logo"
+                        style="width: 15rem; height:auto;"/></a>
+            <div class="card">
+            <div class="card-header">
+                Report Information
+            </div>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">
+                <div class="row">
+                    <div class="col-md-auto">
+                    <b>Version:</b> 5.17.1
+                    </div>
+                </div>
+                </li>
+                <li class="list-group-item">
+                <b>Parameters used:</b> m365 --compliance cis_6.0_m365 iso27001_2022_m365 prowler_threatscore_m365 --az-cli-auth
+                </li>
+                <li class="list-group-item">
+                <b>Date:</b> 2026-02-04T09:28:09.310948
+                </li>
+            </ul>
+            </div>
+        </div>
+                <div class="col-md-2">
+                    <div class="card">
+                        <div class="card-header">
+                            M365 Assessment Summary
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">
+                                <b>M365 Tenant Domain:</b> scarecrow.tw
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header">
+                        M365 Credentials
+                    </div>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">
+                            <b>M365 Identity Type:</b> User
+                            </li>
+                            <li class="list-group-item">
+                                <b>M365 Identity ID:</b> pinhuang_microsoft.com#EXT#@MngEnvMCAP025748.onmicrosoft.com
+                            </li>
+                            
+                        </ul>
+                    </div>
+                </div>
+            <div class="col-md-2">
+            <div class="card">
+                <div class="card-header">
+                    Assessment Overview
+                </div>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">
+                        <b>Total Findings:</b> 25
+                    </li>
+                    <li class="list-group-item">
+                        <b>Passed:</b> 12
+                    </li>
+                    <li class="list-group-item">
+                        <b>Passed (Muted):</b> 0
+                    </li>
+                    <li class="list-group-item">
+                        <b>Failed:</b> 13
+                    </li>
+                    <li class="list-group-item">
+                        <b>Failed (Muted):</b> 0
+                    </li>
+                    <li class="list-group-item">
+                        <b>Total Resources:</b> 13
+                    </li>
+                </ul>
+            </div>
+        </div>
+        </div>
+        </div>
+        <div class="row-mt-3">
+        <div class="col-md-12">
+            <table class="table compact stripe row-border ordering" id="findingsTable" data-order='[[ 5, "asc" ]]' data-page-length='100'>
+            <thead class="thead-light">
+                <tr>
+                    <th scope="col">Status</th>
+                    <th scope="col">Severity</th>
+                    <th scope="col">Service Name</th>
+                    <th scope="col">Region</th>
+                    <th style="width:20%" scope="col">Check ID</th>
+                    <th style="width:20%" scope="col">Check Title</th>
+                    <th scope="col">Resource ID</th>
+                    <th scope="col">Resource Tags</th>
+                    <th scope="col">Status Extended</th>
+                    <th scope="col">Risk</th>
+                    <th scope="col">Recommendation</th>
+                    <th scope="col">Compliance</th>
+                </tr>
+            </thead>
+            <tbody>
+                        <tr class="table-danger">
+                            <td>FAIL</td>
+                            <td>high</td>
+                            <td>admincenter</td>
+                            <td>global</td>
+                            <td>admincenter<wbr />_groups<wbr />_not<wbr />_public<wbr />_visibility</td>
+                            <td>Ensure that only organizationally managed/approved public groups exist</td>
+                            <td>211a3ef2-1704-4d57-a598-e56b9773827a</td>
+                            <td></td>
+                            <td>Group GitHub Enterprise User has None visibility and should be Private.</td>
+                            <td><p class="show-read-more">Unmanaged public groups can allow unauthorized access to organizational resources, posing a risk of data leakage or misuse through easily guessable SharePoint URLs or self-adding to groups via the Azure portal.</p></td>
+                            <td><p class="show-read-more">Review and adjust the privacy settings of Microsoft 365 Groups to ensure only organizationally managed and approved public groups exist.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/microsoft-365-groups-governance"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 1.2.1
+
+&#x2022;ProwlerThreatScore-1.0: 1.2.1
+
+&#x2022;ISO27001-2022: A.5.2, A.5.33, A.8.2
+
+&#x2022;CIS-6.0: 1.2.1
+</p></td>
+                        </tr>
+                        
+                        <tr class="p-3 mb-2 bg-success-custom">
+                            <td>PASS</td>
+                            <td>high</td>
+                            <td>admincenter</td>
+                            <td>global</td>
+                            <td>admincenter<wbr />_groups<wbr />_not<wbr />_public<wbr />_visibility</td>
+                            <td>Ensure that only organizationally managed/approved public groups exist</td>
+                            <td>21ce9dae-dbc4-4290-8b7e-30c0db41ef3f</td>
+                            <td></td>
+                            <td>Group Global Administrator Team has Private visibility.</td>
+                            <td><p class="show-read-more">Unmanaged public groups can allow unauthorized access to organizational resources, posing a risk of data leakage or misuse through easily guessable SharePoint URLs or self-adding to groups via the Azure portal.</p></td>
+                            <td><p class="show-read-more">Review and adjust the privacy settings of Microsoft 365 Groups to ensure only organizationally managed and approved public groups exist.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/microsoft-365-groups-governance"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 1.2.1
+
+&#x2022;ProwlerThreatScore-1.0: 1.2.1
+
+&#x2022;ISO27001-2022: A.5.2, A.5.33, A.8.2
+
+&#x2022;CIS-6.0: 1.2.1
+</p></td>
+                        </tr>
+                        
+                        <tr class="p-3 mb-2 bg-success-custom">
+                            <td>PASS</td>
+                            <td>medium</td>
+                            <td>admincenter</td>
+                            <td>global</td>
+                            <td>admincenter<wbr />_settings<wbr />_password<wbr />_never<wbr />_expire</td>
+                            <td>Ensure the 'Password expiration policy' is set to 'Set passwords to never expire (recommended)'</td>
+                            <td>passwordPolicy</td>
+                            <td></td>
+                            <td>Tenant Password policy is set to never expire.</td>
+                            <td><p class="show-read-more">Arbitrary password expiration policies can lead to weaker passwords due to frequent changes. Users may adopt insecure habits such as using simple, memorable passwords.</p></td>
+                            <td><p class="show-read-more">Enable the 'Never Expire Passwords' option in Microsoft 365 Admin Center.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/microsoft-365/admin/misc/password-policy-recommendations?view=o365-worldwide"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 1.3.1
+
+&#x2022;ProwlerThreatScore-1.0: 1.1.1
+
+&#x2022;ISO27001-2022: A.5.2, A.5.16, A.5.36, A.8.2
+
+&#x2022;CIS-6.0: 1.3.1
+</p></td>
+                        </tr>
+                        
+                        <tr class="p-3 mb-2 bg-success-custom">
+                            <td>PASS</td>
+                            <td>medium</td>
+                            <td>admincenter</td>
+                            <td>global</td>
+                            <td>admincenter<wbr />_users<wbr />_admins<wbr />_reduced<wbr />_license<wbr />_footprint</td>
+                            <td>Ensure administrative accounts use licenses with a reduced application footprint</td>
+                            <td>4fcbe6ac-3c2a-4adb-a408-adc1ff8866b3</td>
+                            <td></td>
+                            <td>User MOD Administrator has administrative roles Global Reader and a valid license: AAD<wbr />_PREMIUM<wbr />_P2.</td>
+                            <td><p class="show-read-more">Licensing administrative accounts with applications like email or collaborative tools increases their exposure to social engineering attacks and malicious content, putting privileged accounts at risk.</p></td>
+                            <td><p class="show-read-more">Assign Microsoft Entra ID P1 or P2 licenses to administrative accounts to participate in essential security services without enabling access to vulnerable applications.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 1.1.4
+
+&#x2022;ProwlerThreatScore-1.0: 1.3.2
+
+&#x2022;ISO27001-2022: A.5.2, A.5.15, A.8.2, A.8.19, A.8.26
+
+&#x2022;CIS-6.0: 1.1.4
+</p></td>
+                        </tr>
+                        
+                        <tr class="p-3 mb-2 bg-success-custom">
+                            <td>PASS</td>
+                            <td>medium</td>
+                            <td>admincenter</td>
+                            <td>global</td>
+                            <td>admincenter<wbr />_users<wbr />_admins<wbr />_reduced<wbr />_license<wbr />_footprint</td>
+                            <td>Ensure administrative accounts use licenses with a reduced application footprint</td>
+                            <td>79d83cfe-dc19-4b29-b734-9494bf2cf171</td>
+                            <td></td>
+                            <td>User NotForUseBreakGlass has administrative roles Global Administrator and does not have a license.</td>
+                            <td><p class="show-read-more">Licensing administrative accounts with applications like email or collaborative tools increases their exposure to social engineering attacks and malicious content, putting privileged accounts at risk.</p></td>
+                            <td><p class="show-read-more">Assign Microsoft Entra ID P1 or P2 licenses to administrative accounts to participate in essential security services without enabling access to vulnerable applications.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 1.1.4
+
+&#x2022;ProwlerThreatScore-1.0: 1.3.2
+
+&#x2022;ISO27001-2022: A.5.2, A.5.15, A.8.2, A.8.19, A.8.26
+
+&#x2022;CIS-6.0: 1.1.4
+</p></td>
+                        </tr>
+                        
+                        <tr class="p-3 mb-2 bg-success-custom">
+                            <td>PASS</td>
+                            <td>medium</td>
+                            <td>admincenter</td>
+                            <td>global</td>
+                            <td>admincenter<wbr />_users<wbr />_admins<wbr />_reduced<wbr />_license<wbr />_footprint</td>
+                            <td>Ensure administrative accounts use licenses with a reduced application footprint</td>
+                            <td>9a344cdc-3e2b-41c9-bcc5-b8d0b6b129c3</td>
+                            <td></td>
+                            <td>User Phil Huang has administrative roles Global Reader and does not have a license.</td>
+                            <td><p class="show-read-more">Licensing administrative accounts with applications like email or collaborative tools increases their exposure to social engineering attacks and malicious content, putting privileged accounts at risk.</p></td>
+                            <td><p class="show-read-more">Assign Microsoft Entra ID P1 or P2 licenses to administrative accounts to participate in essential security services without enabling access to vulnerable applications.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 1.1.4
+
+&#x2022;ProwlerThreatScore-1.0: 1.3.2
+
+&#x2022;ISO27001-2022: A.5.2, A.5.15, A.8.2, A.8.19, A.8.26
+
+&#x2022;CIS-6.0: 1.1.4
+</p></td>
+                        </tr>
+                        
+                        <tr class="table-danger">
+                            <td>FAIL</td>
+                            <td>medium</td>
+                            <td>admincenter</td>
+                            <td>global</td>
+                            <td>admincenter<wbr />_users<wbr />_between<wbr />_two<wbr />_and<wbr />_four<wbr />_global<wbr />_admins</td>
+                            <td>Ensure that between two and four global admins are designated</td>
+                            <td>1f94658d-185d-4025-88f6-f5336ccd2e57</td>
+                            <td></td>
+                            <td>There are 1 global administrators. It should be more than one and less than five.</td>
+                            <td><p class="show-read-more">Having only one global administrator increases the risk of unmonitored actions and operational disruptions if that administrator is unavailable. Having more than four increases the likelihood of a breach through one of these highly privileged accounts.</p></td>
+                            <td><p class="show-read-more">Review the number of global administrators in your tenant. Add or remove global admins as necessary to ensure compliance with the recommended range of two to four.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/manage-roles-portal"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 1.1.3
+
+&#x2022;ProwlerThreatScore-1.0: 1.3.1
+
+&#x2022;ISO27001-2022: A.5.2, A.8.2
+
+&#x2022;CIS-6.0: 1.1.3
+</p></td>
+                        </tr>
+                        
+                        <tr class="table-danger">
+                            <td>FAIL</td>
+                            <td>high</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_admin<wbr />_portals<wbr />_access<wbr />_restriction</td>
+                            <td>Ensure that only administrative roles have access to Microsoft Admin Portals</td>
+                            <td>conditionalAccessPolicies</td>
+                            <td></td>
+                            <td>No Conditional Access Policy limits Entra Admin Center access to administrative roles.</td>
+                            <td><p class="show-read-more">Allowing non-administrative users to access Microsoft Admin Portals increases the risk of unauthorized changes, privilege escalation, and potential security misconfigurations. Attackers could exploit these privileges to manipulate settings, disable security features, or access sensitive data.</p></td>
+                            <td><p class="show-read-more">Enforce Conditional Access policies to restrict Microsoft Admin Portals to predefined administrative roles. Ensure that only necessary users have access to these portals, applying the principle of least privilege and conducting periodic access reviews to maintain security compliance.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;ProwlerThreatScore-1.0: 1.1.18
+
+&#x2022;ISO27001-2022: A.5.2, A.5.3, A.5.10, A.5.15, A.5.18, A.5.24, A.7.4, A.8.2, A.8.3
+
+&#x2022;CIS-6.0: 5.1.2.4
+</p></td>
+                        </tr>
+                        
+                        <tr class="p-3 mb-2 bg-success-custom">
+                            <td>PASS</td>
+                            <td>high</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_admin<wbr />_users<wbr />_mfa<wbr />_enabled</td>
+                            <td>Ensure multifactor authentication is enabled for all users in administrative roles.</td>
+                            <td>d98328d4-c4ba-4de8-bc53-1d71faf0c10e</td>
+                            <td></td>
+                            <td>Conditional Access Policy 'Secure password change on high user risk for Microsoft partners and vendors' enforces MFA for administrative roles.</td>
+                            <td><p class="show-read-more">Without MFA enabled for administrative roles, attackers could compromise privileged accounts with only a single authentication factor, increasing the risk of data breaches and unauthorized access to sensitive resources.</p></td>
+                            <td><p class="show-read-more">Enable MFA for all users in administrative roles using a Conditional Access policy in Microsoft Entra.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-admin-mfa"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.2.2.1
+
+&#x2022;ProwlerThreatScore-1.0: 1.1.2, 1.1.10
+
+&#x2022;ISO27001-2022: A.5.2, A.5.3, A.5.17, A.5.24, A.8.2, A.8.5
+
+&#x2022;CIS-6.0: 5.2.2.1
+</p></td>
+                        </tr>
+                        
+                        <tr class="table-danger">
+                            <td>FAIL</td>
+                            <td>high</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_admin<wbr />_users<wbr />_phishing<wbr />_resistant<wbr />_mfa<wbr />_enabled</td>
+                            <td>Ensure phishing-resistant MFA strength is required for all administrator accounts</td>
+                            <td>conditionalAccessPolicies</td>
+                            <td></td>
+                            <td>No Conditional Access Policy requires Phishing-resistant MFA strength for admin users.</td>
+                            <td><p class="show-read-more">Administrators using weaker MFA methods, such as SMS or push notifications, are vulnerable to phishing attacks and MFA fatigue attacks. Attackers can intercept codes or trick users into approving fraudulent authentication requests, leading to unauthorized access to critical systems.</p></td>
+                            <td><p class="show-read-more">Require phishing-resistant MFA strength for all administrator accounts through Conditional Access policies. Enforce the use of FIDO2 security keys, Windows Hello for Business, or certificate-based authentication. Ensure administrators are pre-registered for these methods before enforcement to prevent lockouts. Maintain a break-glass account exempt from this policy for emergency access.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-admin-phish-resistant-mfa#create-a-conditional-access-policy"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.2.2.5
+
+&#x2022;ProwlerThreatScore-1.0: 1.1.5
+
+&#x2022;ISO27001-2022: A.5.2, A.5.3, A.5.7, A.5.15, A.8.1, A.8.2, A.8.12
+
+&#x2022;CIS-6.0: 5.2.2.5
+</p></td>
+                        </tr>
+                        
+                        <tr class="table-danger">
+                            <td>FAIL</td>
+                            <td>high</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_admin<wbr />_users<wbr />_sign<wbr />_in<wbr />_frequency<wbr />_enabled</td>
+                            <td>Ensure Sign-in frequency periodic reauthentication is enabled and properly configured.</td>
+                            <td>conditionalAccessPolicies</td>
+                            <td></td>
+                            <td>No Conditional Access Policy enforces sign-in frequency for admin users.</td>
+                            <td><p class="show-read-more">Allowing persistent browser sessions and long sign-in frequencies for administrative users increases the risk of unauthorized access. Attackers could exploit session persistence to maintain access to an admin account without reauthentication, increasing the likelihood of account compromise, especially in cases of credential theft or session hijacking.</p></td>
+                            <td><p class="show-read-more">Enforce a sign-in frequency limit of no more than 4 hours for E3 tenants (or 24 hours for E5 with Privileged Identity Management) and set browser sessions to Never persistent. This ensures that administrative users are regularly reauthenticated, reducing the risk of prolonged unauthorized access and mitigating session hijacking threats.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-session-lifetime#user-sign-in-frequency"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.2.2.4
+
+&#x2022;ProwlerThreatScore-1.0: 1.3.8
+
+&#x2022;ISO27001-2022: A.5.2, A.5.3, A.5.17, A.7.4, A.8.2, A.8.5
+
+&#x2022;CIS-6.0: 5.2.2.11
+</p></td>
+                        </tr>
+                        
+                        <tr class="table-danger">
+                            <td>FAIL</td>
+                            <td>medium</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_dynamic<wbr />_group<wbr />_for<wbr />_guests<wbr />_created</td>
+                            <td>Ensure a dynamic group for guest users is created.</td>
+                            <td>group</td>
+                            <td></td>
+                            <td>No dynamic group for guest users was found in Microsoft Entra.</td>
+                            <td><p class="show-read-more">Without a dynamic group for guest users, administrators may need to manually manage access controls, leading to potential security gaps and inconsistent policy enforcement.</p></td>
+                            <td><p class="show-read-more">Create a dynamic group for guest users to automate policy enforcement and access control.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/identity/users/groups-create-rule"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.1.3.1
+
+&#x2022;ProwlerThreatScore-1.0: 1.2.2
+
+&#x2022;CIS-6.0: 5.1.3.1
+</p></td>
+                        </tr>
+                        
+                        <tr class="p-3 mb-2 bg-success-custom">
+                            <td>PASS</td>
+                            <td>medium</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_identity<wbr />_protection<wbr />_sign<wbr />_in<wbr />_risk<wbr />_enabled</td>
+                            <td>Ensure that Identity Protection sign-in risk policies are enabled</td>
+                            <td>eaa3d9be-735b-4b00-aa9a-f40dc47657ed</td>
+                            <td></td>
+                            <td>Conditional Access Policy 'Reauthentication on signin risk for Microsoft partners and vendors' is a sign-in risk based Identity Protection Policy and does protect against high and medium risk potential sign-in attempts.</td>
+                            <td><p class="show-read-more">Without Identity Protection sign-in risk policies enabled, suspicious sign-in attempts may go unnoticed, allowing attackers to access accounts using stolen or compromised credentials. This increases the risk of unauthorized access, data breaches, and privilege escalation.</p></td>
+                            <td><p class="show-read-more">Enable Identity Protection sign-in risk policies to detect and respond to suspicious login attempts in real time. Configure Conditional Access to require MFA for risky sign-ins and ensure all users are enrolled in MFA to prevent account lockouts. Regularly review sign-in risk reports to identify and mitigate potential security threats.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.2.2.7
+
+&#x2022;ProwlerThreatScore-1.0: 1.2.5
+
+&#x2022;ISO27001-2022: A.5.1, A.5.7, A.5.19, A.5.21, A.5.34, A.5.36, A.8.5, A.8.30
+
+&#x2022;CIS-6.0: 5.2.2.7
+</p></td>
+                        </tr>
+                        
+                        <tr class="p-3 mb-2 bg-success-custom">
+                            <td>PASS</td>
+                            <td>medium</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_identity<wbr />_protection<wbr />_user<wbr />_risk<wbr />_enabled</td>
+                            <td>Ensure that Identity Protection user risk policies are enabled</td>
+                            <td>d98328d4-c4ba-4de8-bc53-1d71faf0c10e</td>
+                            <td></td>
+                            <td>Conditional Access Policy 'Secure password change on high user risk for Microsoft partners and vendors' is a user risk based Identity Protection Policy and does protect against high risk potential account compromises.</td>
+                            <td><p class="show-read-more">Without Identity Protection user risk policies enabled, compromised accounts may go undetected, allowing attackers to exploit breached credentials and gain unauthorized access. The absence of automated responses to user risk levels increases the likelihood of security incidents, such as data breaches or privilege escalation.</p></td>
+                            <td><p class="show-read-more">Enable Identity Protection user risk policies to detect and respond to potential account compromises. Configure Conditional Access policies to enforce MFA or password resets when a high user risk level is detected. Regularly review the Risky Users section to assess potential threats before enforcing strict access controls.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.2.2.6
+
+&#x2022;ProwlerThreatScore-1.0: 1.2.4
+
+&#x2022;ISO27001-2022: A.5.1, A.5.7, A.5.19, A.5.21, A.5.34, A.5.36, A.8.30
+
+&#x2022;CIS-6.0: 5.2.2.6
+</p></td>
+                        </tr>
+                        
+                        <tr class="table-danger">
+                            <td>FAIL</td>
+                            <td>high</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_intune<wbr />_enrollment<wbr />_sign<wbr />_in<wbr />_frequency<wbr />_every<wbr />_time</td>
+                            <td>Ensure sign-in frequency for Intune Enrollment is set to every time</td>
+                            <td>conditionalAccessPolicies</td>
+                            <td></td>
+                            <td>No Conditional Access Policy enforces Every Time sign-in frequency for Intune Enrollment.</td>
+                            <td><p class="show-read-more">If not enforced, attackers with compromised credentials may enroll a new device into Intune and gain persistent and elevated access through a bypass of compliance-based Conditional Access rules.</p></td>
+                            <td><p class="show-read-more">Configure a Conditional Access policy that targets Microsoft Intune Enrollment and enforces sign-in frequency to 'Every time'. This ensures that users must reauthenticate for each Intune enrollment action, reducing the risk of unauthorized device enrollment using compromised credentials. Note: Microsoft accounts for a five-minute clock skew when 'every time' is selected, ensuring users are not prompted more frequently than once every five minutes.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-session#sign-in-frequency"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-6.0: 5.2.3.1
+</p></td>
+                        </tr>
+                        
+                        <tr class="table-danger">
+                            <td>FAIL</td>
+                            <td>critical</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_legacy<wbr />_authentication<wbr />_blocked</td>
+                            <td>Ensure that Conditional Access policy blocks legacy authentication</td>
+                            <td>conditionalAccessPolicies</td>
+                            <td></td>
+                            <td>No Conditional Access Policy blocks legacy authentication.</td>
+                            <td><p class="show-read-more">Legacy authentication protocols do not support MFA, making them vulnerable to credential-stuffing and brute-force attacks. Attackers commonly exploit these protocols to bypass security controls and gain unauthorized access.</p></td>
+                            <td><p class="show-read-more">Enforce Conditional Access policies to block legacy authentication across all users in Microsoft Entra ID. Ensure all applications and devices use modern authentication methods such as OAuth 2.0. For necessary exceptions (e.g., multifunction printers), configure secure alternatives following Microsoft's mail flow best practices.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-legacy-authentication"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.2.2.3
+
+&#x2022;ProwlerThreatScore-1.0: 1.1.4
+
+&#x2022;ISO27001-2022: A.5.17, A.5.36
+
+&#x2022;CIS-6.0: 5.2.2.3
+</p></td>
+                        </tr>
+                        
+                        <tr class="table-danger">
+                            <td>FAIL</td>
+                            <td>critical</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_managed<wbr />_device<wbr />_required<wbr />_for<wbr />_authentication</td>
+                            <td>Ensure that only managed devices are required for authentication</td>
+                            <td>conditionalAccessPolicies</td>
+                            <td></td>
+                            <td>No Conditional Access Policy requires a managed device for authentication.</td>
+                            <td><p class="show-read-more">Allowing authentication from unmanaged devices increases the attack surface, as these devices may lack security controls, endpoint detection, and compliance policies. Attackers could leverage compromised credentials from unsecured devices to gain unauthorized access to corporate resources.</p></td>
+                            <td><p class="show-read-more">Enforce Conditional Access policies requiring authentication only from managed devices. Configure policies to allow access only from Entra hybrid joined or Intune-compliant devices. This ensures that only secure, policy-enforced endpoints can access corporate resources, reducing the risk of credential theft and unauthorized access.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/mem/intune/protect/create-conditional-access-intune"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.2.2.10
+
+&#x2022;ProwlerThreatScore-1.0: 1.1.6
+
+&#x2022;ISO27001-2022: A.5.17, A.8.1, A.8.5
+
+&#x2022;CIS-6.0: 5.2.2.9
+</p></td>
+                        </tr>
+                        
+                        <tr class="table-danger">
+                            <td>FAIL</td>
+                            <td>critical</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_managed<wbr />_device<wbr />_required<wbr />_for<wbr />_mfa<wbr />_registration</td>
+                            <td>Ensure that only managed devices are required for MFA registration</td>
+                            <td>conditionalAccessPolicies</td>
+                            <td></td>
+                            <td>No Conditional Access Policy requires a managed device for MFA registration.</td>
+                            <td><p class="show-read-more">If users are allowed to register MFA on unmanaged or potentially compromised devices, attackers with stolen credentials may register their own MFA methods, effectively locking out legitimate users and taking over accounts. This increases the risk of unauthorized access, data breaches, and privilege escalation.</p></td>
+                            <td><p class="show-read-more">Enforce MFA registration only from managed devices by requiring compliance through Intune or Entra hybrid join. This ensures that users enroll MFA using secure, organization-controlled devices.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-all-users-device-registration"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.2.2.11
+
+&#x2022;ProwlerThreatScore-1.0: 1.1.7
+
+&#x2022;ISO27001-2022: A.8.1
+
+&#x2022;CIS-6.0: 5.2.2.10
+</p></td>
+                        </tr>
+                        
+                        <tr class="table-danger">
+                            <td>FAIL</td>
+                            <td>medium</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_password<wbr />_hash<wbr />_sync<wbr />_enabled</td>
+                            <td>Ensure that password hash sync is enabled for hybrid deployments.</td>
+                            <td>1708f51f-0264-4859-8eef-de250a7d07fd</td>
+                            <td></td>
+                            <td>Password hash synchronization is not enabled for hybrid Microsoft Entra deployments.</td>
+                            <td><p class="show-read-more">If password hash synchronization is not enabled, users may need to maintain multiple passwords, increasing security risks. Additionally, leaked credential detection for hybrid accounts would not be available, reducing the organization's ability to prevent account compromises.</p></td>
+                            <td><p class="show-read-more">Enable password hash synchronization in Microsoft Entra Connect to streamline authentication and enhance security monitoring.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/whatis-phs"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.1.8.1
+
+&#x2022;ProwlerThreatScore-1.0: 4.1.2
+
+&#x2022;CIS-6.0: 5.1.8.1
+</p></td>
+                        </tr>
+                        
+                        <tr class="p-3 mb-2 bg-success-custom">
+                            <td>PASS</td>
+                            <td>high</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_policy<wbr />_ensure<wbr />_default<wbr />_user<wbr />_cannot<wbr />_create<wbr />_tenants</td>
+                            <td>Ensure that 'Restrict non-admin users from creating tenants' is set to 'Yes'</td>
+                            <td>authorizationPolicy</td>
+                            <td></td>
+                            <td>Tenant creation is disabled for non-admin users.</td>
+                            <td><p class="show-read-more">It is recommended to only allow an administrator to create new tenants. This prevent users from creating new Azure AD or Azure AD B2C tenants and ensures that only authorized users are able to do so.</p></td>
+                            <td><p class="show-read-more">Enforcing this setting will ensure that only authorized users are able to create new tenants.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#tenant-creator"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.1.2.3
+
+&#x2022;ProwlerThreatScore-1.0: 1.3.4
+
+&#x2022;ISO27001-2022: A.5.2, A.5.3, A.5.36, A.8.2
+
+&#x2022;CIS-6.0: 5.1.2.3
+</p></td>
+                        </tr>
+                        
+                        <tr class="p-3 mb-2 bg-success-custom">
+                            <td>PASS</td>
+                            <td>medium</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_policy<wbr />_guest<wbr />_invite<wbr />_only<wbr />_for<wbr />_admin<wbr />_roles</td>
+                            <td>Ensure that 'Guest invite restrictions' is set to 'Only users assigned to specific admin roles can invite guest users'</td>
+                            <td>authorizationPolicy</td>
+                            <td></td>
+                            <td>Guest invitations are restricted to users with specific administrative roles only.</td>
+                            <td><p class="show-read-more">Restricting invitations to users with specific administrator roles ensures that only authorized accounts have access to cloud resources. This helps to maintain 'Need to Know' permissions and prevents inadvertent access to data. By default the setting Guest invite restrictions is set to Anyone in the organization can invite guest users including guests and non-admins. This would allow anyone within the organization to invite guests and non-admins to the tenant, posing a security risk.</p></td>
+                            <td><p class="show-read-more">Restrict guest user invitations to only designated administrators or the Guest Inviter role to enhance security.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#guest-inviter"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.1.6.3
+
+&#x2022;ProwlerThreatScore-1.0: 1.3.7
+
+&#x2022;ISO27001-2022: A.5.2, A.5.3, A.5.24, A.5.36, A.8.2
+
+&#x2022;CIS-6.0: 5.1.6.3
+</p></td>
+                        </tr>
+                        
+                        <tr class="p-3 mb-2 bg-success-custom">
+                            <td>PASS</td>
+                            <td>medium</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_policy<wbr />_guest<wbr />_users<wbr />_access<wbr />_restrictions</td>
+                            <td>Ensure That 'Guest users access restrictions' is set to 'Guest user access is restricted to properties and memberships of their own directory objects'</td>
+                            <td>authorizationPolicy</td>
+                            <td></td>
+                            <td>Guest user access is restricted to properties and memberships of their own directory objects</td>
+                            <td><p class="show-read-more">Limiting guest access ensures that guest accounts do not have permission for certain directory tasks, such as enumerating users, groups or other directory resources, and cannot be assigned to administrative roles in your directory. Guest access has three levels of restriction. 1. Guest users have the same access as members (most inclusive), 2. Guest users have limited access to properties and memberships of directory objects (default value), 3. Guest user access is restricted to properties and memberships of their own directory objects (most restrictive). The recommended option is the 3rd, most restrictive: 'Guest user access is restricted to their own directory object'.</p></td>
+                            <td><p class="show-read-more">Restrict guest user access in Microsoft Entra to limit the exposure of directory objects and reduce security risks.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/fundamentals/users-default-permissions#member-and-guest-users"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.1.6.2
+
+&#x2022;ProwlerThreatScore-1.0: 1.3.6
+
+&#x2022;ISO27001-2022: A.5.10, A.5.15, A.5.18, A.5.36, A.7.4, A.8.3
+
+&#x2022;CIS-6.0: 5.1.6.2
+</p></td>
+                        </tr>
+                        
+                        <tr class="table-danger">
+                            <td>FAIL</td>
+                            <td>high</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_policy<wbr />_restricts<wbr />_user<wbr />_consent<wbr />_for<wbr />_apps</td>
+                            <td>Ensure 'User consent for applications' is set to 'Do not allow user consent'</td>
+                            <td>authorizationPolicy</td>
+                            <td></td>
+                            <td>Entra allows users to consent apps accessing company data on their behalf.</td>
+                            <td><p class="show-read-more">If Microsoft Entra ID is running as an identity provider for third-party applications, permissions and consent should be limited to administrators or pre-approved. Malicious applications may attempt to exfiltrate data or abuse privileged user accounts.</p></td>
+                            <td><p class="show-read-more">Disable user consent for applications in the Microsoft Entra admin center. This ensures that end users and group owners cannot grant consent to applications, requiring administrator approval for all future consent operations, thereby reducing the risk of unauthorized access to company data.</p> <a class="read-more" href="https://learn.microsoft.com/en-gb/entra/identity/enterprise-apps/configure-user-consent?pivots=portal"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.1.5.1
+
+&#x2022;ProwlerThreatScore-1.0: 1.3.5
+
+&#x2022;ISO27001-2022: A.5.36, A.8.18, A.8.26
+
+&#x2022;CIS-6.0: 5.1.5.1
+</p></td>
+                        </tr>
+                        
+                        <tr class="table-danger">
+                            <td>FAIL</td>
+                            <td>high</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_thirdparty<wbr />_integrated<wbr />_apps<wbr />_not<wbr />_allowed</td>
+                            <td>Ensure third party integrated applications are not allowed</td>
+                            <td>authorizationPolicy</td>
+                            <td></td>
+                            <td>App creation is not disabled for non-admin users.</td>
+                            <td><p class="show-read-more">It is recommended to only allow an administrator to register custom-developed applications. This ensures that the application undergoes a formal security review and approval process prior to exposing Azure Active Directory data. Certain users like developers or other high-request users may also be delegated permissions to prevent them from waiting on an administrative user. Your organization should review your policies and decide your needs.</p></td>
+                            <td><p class="show-read-more">Disable third-party integrated application permissions unless explicitly required. If third-party applications are necessary, implement strict approval processes and security controls to mitigate risks associated with external integrations.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/delegate-app-roles#restrict-who-can-create-applications"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.1.2.2
+
+&#x2022;ProwlerThreatScore-1.0: 1.3.3
+
+&#x2022;ISO27001-2022: A.8.18, A.8.26
+
+&#x2022;CIS-6.0: 5.1.6.1
+</p></td>
+                        </tr>
+                        
+                        <tr class="p-3 mb-2 bg-success-custom">
+                            <td>PASS</td>
+                            <td>critical</td>
+                            <td>entra</td>
+                            <td>global</td>
+                            <td>entra<wbr />_users<wbr />_mfa<wbr />_enabled</td>
+                            <td>Ensure multifactor authentication is enabled for all users.</td>
+                            <td>d98328d4-c4ba-4de8-bc53-1d71faf0c10e</td>
+                            <td></td>
+                            <td>Conditional Access Policy 'Secure password change on high user risk for Microsoft partners and vendors' enforces MFA for all users.</td>
+                            <td><p class="show-read-more">Without multifactor authentication (MFA), users are at a higher risk of account compromise due to credential theft, phishing, or brute-force attacks. A single-factor authentication method, such as passwords, is often insufficient to protect against modern cyber threats.</p></td>
+                            <td><p class="show-read-more">Enable multifactor authentication for all users in the Microsoft 365 tenant. Ensure users register at least one strong second-factor authentication method, such as Microsoft Authenticator, SMS codes, or phone calls. Educate users on the importance of MFA and provide clear instructions for enrollment to minimize disruptions.</p> <a class="read-more" href="https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-enable-azure-mfa"><i class="fas fa-external-link-alt"></i></a></td>
+                            <td><p class="show-read-more">
+&#x2022;CIS-4.0: 5.2.2.2
+
+&#x2022;ProwlerThreatScore-1.0: 1.1.3, 1.1.11
+
+&#x2022;ISO27001-2022: A.5.17, A.8.1, A.8.5
+
+&#x2022;CIS-6.0: 5.1.2.1, 5.2.2.2
+</p></td>
+                        </tr>
+                        
+            </tbody>
+            </table>
+        </div>
+    </div>
+    <!-- Table search and paginator -->
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"
+        integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.bundle.min.js"
+        integrity="sha384-1CmrxMRARb6aLqgBO7yyAxTOQE2AKb9GfXnEo760AUcUmFx3ibVJJAzGytlQcNXd"
+        crossorigin="anonymous"></script>
+    <!-- https://datatables.net/download/index with jQuery, DataTables, Buttons, SearchPanes, and Select //-->
+    <script type="text/javascript"
+        src="https://cdn.datatables.net/v/dt/jqc-1.12.4/dt-1.10.25/b-1.7.1/sp-1.4.0/sl-1.3.3/datatables.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            // Initialise the table with 50 rows, and some search/filtering panes
+            $('#findingsTable').DataTable({
+                responsive: true,
+                // Show 25, 50, 100 and All records
+                lengthChange: true,
+                lengthMenu: [[25, 50, 100, -1], [25, 50, 100, "All"]],
+                searchPanes: {
+                    cascadePanes: true,
+                    viewTotal: true,
+                },
+                dom: 'Blfrtip',
+                language: {
+                    // To enable a filter button instead of the filter row
+                    searchPanes: {
+                        clearMessage: 'Clear Filters',
+                        collapse: { 0: 'Filters', _: 'Filters (%d)' },
+                        initCollapsed: true
+
+                    }
+                },
+                buttons: [
+                    {
+                        extend: 'searchPanes',
+                        config: {
+                            cascadePanes: true,
+                            viewTotal: true,
+                            orderable: false
+                        }
+                    }
+                ],
+                columnDefs: [
+                    {
+                        searchPanes: {
+                            show: true,
+                            pagingType: 'numbers',
+                            searching: true
+                        },
+                        // Show all filters
+                        targets: [0, 1, 2, 3, 5, 7]
+                    }
+                ]
+            });
+            var maxLength = 30;
+            // ReadMore ReadLess
+            $(".show-read-more").each(function () {
+                var myStr = $(this).html();
+                var textLength = $(this).text().length;
+                if (textLength > maxLength) {
+                    // Find the position where to cut while preserving HTML tags and breaking at word boundaries
+                    var cutPosition = 0;
+                    var currentLength = 0;
+                    var inTag = false;
+                    var lastWordBoundary = 0;
+                    var tagStack = [];
+
+                    for (var i = 0; i < myStr.length; i++) {
+                        if (myStr[i] === '<') {
+                            inTag = true;
+                            // Track opening tags
+                            if (myStr[i + 1] !== '/') {
+                                var tagEnd = myStr.indexOf('>', i);
+                                if (tagEnd !== -1) {
+                                    var tagName = myStr.substring(i + 1, tagEnd).split(' ')[0];
+                                    tagStack.push(tagName);
+                                }
+                            } else {
+                                // Closing tag
+                                var tagEnd = myStr.indexOf('>', i);
+                                if (tagEnd !== -1) {
+                                    var tagName = myStr.substring(i + 2, tagEnd).split(' ')[0];
+                                    if (tagStack.length > 0) {
+                                        tagStack.pop();
+                                    }
+                                }
+                            }
+                        } else if (myStr[i] === '>') {
+                            inTag = false;
+                        } else if (!inTag) {
+                            currentLength++;
+                            // Only consider word boundaries if we're not inside any HTML tags
+                            if (tagStack.length === 0 && (myStr[i] === ' ' || myStr[i] === '.' || myStr[i] === ',' || myStr[i] === ';' || myStr[i] === ':' || myStr[i] === '!' || myStr[i] === '?')) {
+                                lastWordBoundary = i + 1;
+                            }
+
+                            if (currentLength >= maxLength) {
+                                // If we're inside HTML tags, find the next closing tag
+                                if (tagStack.length > 0) {
+                                    // Find the next closing tag for the current open tag
+                                    var nextClosingTag = '</' + tagStack[tagStack.length - 1] + '>';
+                                    var closingTagPos = myStr.indexOf(nextClosingTag, i);
+                                    if (closingTagPos !== -1) {
+                                        cutPosition = closingTagPos + nextClosingTag.length;
+                                    } else {
+                                        // If no closing tag found, use current position
+                                        cutPosition = i + 1;
+                                    }
+                                } else {
+                                    // Use the last word boundary if available, otherwise use current position
+                                    cutPosition = lastWordBoundary > 0 ? lastWordBoundary : i + 1;
+                                }
+                                break;
+                            }
+                        }
+                    }
+
+                    var newStr = myStr.substring(0, cutPosition);
+                    var removedStr = myStr.substring(cutPosition);
+                    $(this).empty().html(newStr);
+                    $(this).append(' <a href="javascript:void(0);" class="read-more">read more...</a>');
+                    $(this).append('<span class="more-text">' + removedStr + '</span>');
+                }
+            });
+            $(".read-more").click(function () {
+                $(this).siblings(".more-text").contents().unwrap();
+                $(this).remove();
+            });
+        });
+    </script>
+</body>
+
+</html>

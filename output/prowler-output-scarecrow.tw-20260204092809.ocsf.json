@@ -1,0 +1,3170 @@
+[{
+    "message": "Group GitHub Enterprise User has None visibility and should be Private.",
+    "metadata": {
+        "event_code": "admincenter_groups_not_public_visibility",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 4,
+    "severity": "High",
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "Group GitHub Enterprise User has None visibility and should be Private.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/manage-groups?view=o365-worldwide",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "1.2.1"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.2.1"
+            ],
+            "ISO27001-2022": [
+                "A.5.2",
+                "A.5.33",
+                "A.8.2"
+            ],
+            "CIS-6.0": [
+                "1.2.1"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Ensure that only organizationally managed and approved public groups exist to prevent unauthorized access to sensitive group resources like SharePoint, Teams, or other shared assets.",
+        "title": "Ensure that only organizationally managed/approved public groups exist",
+        "types": [],
+        "uid": "prowler-m365-admincenter_groups_not_public_visibility-1708f51f-0264-4859-8eef-de250a7d07fd-global-GitHub Enterprise User"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "id": "211a3ef2-1704-4d57-a598-e56b9773827a",
+                    "name": "GitHub Enterprise User",
+                    "visibility": null
+                }
+            },
+            "group": {
+                "name": "admincenter"
+            },
+            "labels": [],
+            "name": "GitHub Enterprise User",
+            "type": "Active teams & groups",
+            "uid": "211a3ef2-1704-4d57-a598-e56b9773827a"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Review and adjust the privacy settings of Microsoft 365 Groups to ensure only organizationally managed and approved public groups exist.",
+        "references": [
+            "https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/microsoft-365-groups-governance"
+        ]
+    },
+    "risk_details": "Unmanaged public groups can allow unauthorized access to organizational resources, posing a risk of data leakage or misuse through easily guessable SharePoint URLs or self-adding to groups via the Azure portal.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "Group Global Administrator Team has Private visibility.",
+    "metadata": {
+        "event_code": "admincenter_groups_not_public_visibility",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 4,
+    "severity": "High",
+    "status": "New",
+    "status_code": "PASS",
+    "status_detail": "Group Global Administrator Team has Private visibility.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/manage-groups?view=o365-worldwide",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "1.2.1"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.2.1"
+            ],
+            "ISO27001-2022": [
+                "A.5.2",
+                "A.5.33",
+                "A.8.2"
+            ],
+            "CIS-6.0": [
+                "1.2.1"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Ensure that only organizationally managed and approved public groups exist to prevent unauthorized access to sensitive group resources like SharePoint, Teams, or other shared assets.",
+        "title": "Ensure that only organizationally managed/approved public groups exist",
+        "types": [],
+        "uid": "prowler-m365-admincenter_groups_not_public_visibility-1708f51f-0264-4859-8eef-de250a7d07fd-global-Global Administrator Team"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "id": "21ce9dae-dbc4-4290-8b7e-30c0db41ef3f",
+                    "name": "Global Administrator Team",
+                    "visibility": "Private"
+                }
+            },
+            "group": {
+                "name": "admincenter"
+            },
+            "labels": [],
+            "name": "Global Administrator Team",
+            "type": "Active teams & groups",
+            "uid": "21ce9dae-dbc4-4290-8b7e-30c0db41ef3f"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Review and adjust the privacy settings of Microsoft 365 Groups to ensure only organizationally managed and approved public groups exist.",
+        "references": [
+            "https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/microsoft-365-groups-governance"
+        ]
+    },
+    "risk_details": "Unmanaged public groups can allow unauthorized access to organizational resources, posing a risk of data leakage or misuse through easily guessable SharePoint URLs or self-adding to groups via the Azure portal.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "Tenant Password policy is set to never expire.",
+    "metadata": {
+        "event_code": "admincenter_settings_password_never_expire",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 3,
+    "severity": "Medium",
+    "status": "New",
+    "status_code": "PASS",
+    "status_detail": "Tenant Password policy is set to never expire.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://www.cisecurity.org/insights/white-papers/cis-password-policy-guide",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "1.3.1"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.1.1"
+            ],
+            "ISO27001-2022": [
+                "A.5.2",
+                "A.5.16",
+                "A.5.36",
+                "A.8.2"
+            ],
+            "CIS-6.0": [
+                "1.3.1"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "This control ensures that the password expiration policy is set to 'Set passwords to never expire (recommended)'. This aligns with modern recommendations to enhance security by avoiding arbitrary password changes and focusing on supplementary controls like MFA.",
+        "title": "Ensure the 'Password expiration policy' is set to 'Set passwords to never expire (recommended)'",
+        "types": [],
+        "uid": "prowler-m365-admincenter_settings_password_never_expire-1708f51f-0264-4859-8eef-de250a7d07fd-global-Password Policy"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "password_validity_period": 2147483647
+                }
+            },
+            "group": {
+                "name": "admincenter"
+            },
+            "labels": [],
+            "name": "Password Policy",
+            "type": "Security & privacy settings",
+            "uid": "passwordPolicy"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Enable the 'Never Expire Passwords' option in Microsoft 365 Admin Center.",
+        "references": [
+            "https://learn.microsoft.com/en-us/microsoft-365/admin/misc/password-policy-recommendations?view=o365-worldwide"
+        ]
+    },
+    "risk_details": "Arbitrary password expiration policies can lead to weaker passwords due to frequent changes. Users may adopt insecure habits such as using simple, memorable passwords.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "User MOD Administrator has administrative roles Global Reader and a valid license: AAD_PREMIUM_P2.",
+    "metadata": {
+        "event_code": "admincenter_users_admins_reduced_license_footprint",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 3,
+    "severity": "Medium",
+    "status": "New",
+    "status_code": "PASS",
+    "status_detail": "User MOD Administrator has administrative roles Global Reader and a valid license: AAD_PREMIUM_P2.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts?view=o365-worldwide",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "1.1.4"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.3.2"
+            ],
+            "ISO27001-2022": [
+                "A.5.2",
+                "A.5.15",
+                "A.8.2",
+                "A.8.19",
+                "A.8.26"
+            ],
+            "CIS-6.0": [
+                "1.1.4"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Administrative accounts must use licenses with a reduced application footprint, such as Microsoft Entra ID P1 or P2, or avoid licenses entirely when possible. This minimizes the attack surface associated with privileged identities.",
+        "title": "Ensure administrative accounts use licenses with a reduced application footprint",
+        "types": [],
+        "uid": "prowler-m365-admincenter_users_admins_reduced_license_footprint-1708f51f-0264-4859-8eef-de250a7d07fd-global-MOD Administrator"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "id": "4fcbe6ac-3c2a-4adb-a408-adc1ff8866b3",
+                    "name": "MOD Administrator",
+                    "directory_roles": [
+                        "Global Reader"
+                    ],
+                    "license": "AAD_PREMIUM_P2",
+                    "user_type": null
+                }
+            },
+            "group": {
+                "name": "admincenter"
+            },
+            "labels": [],
+            "name": "MOD Administrator",
+            "type": "Active users",
+            "uid": "4fcbe6ac-3c2a-4adb-a408-adc1ff8866b3"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Assign Microsoft Entra ID P1 or P2 licenses to administrative accounts to participate in essential security services without enabling access to vulnerable applications.",
+        "references": [
+            "https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide"
+        ]
+    },
+    "risk_details": "Licensing administrative accounts with applications like email or collaborative tools increases their exposure to social engineering attacks and malicious content, putting privileged accounts at risk.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "User NotForUseBreakGlass has administrative roles Global Administrator and does not have a license.",
+    "metadata": {
+        "event_code": "admincenter_users_admins_reduced_license_footprint",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 3,
+    "severity": "Medium",
+    "status": "New",
+    "status_code": "PASS",
+    "status_detail": "User NotForUseBreakGlass has administrative roles Global Administrator and does not have a license.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts?view=o365-worldwide",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "1.1.4"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.3.2"
+            ],
+            "ISO27001-2022": [
+                "A.5.2",
+                "A.5.15",
+                "A.8.2",
+                "A.8.19",
+                "A.8.26"
+            ],
+            "CIS-6.0": [
+                "1.1.4"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Administrative accounts must use licenses with a reduced application footprint, such as Microsoft Entra ID P1 or P2, or avoid licenses entirely when possible. This minimizes the attack surface associated with privileged identities.",
+        "title": "Ensure administrative accounts use licenses with a reduced application footprint",
+        "types": [],
+        "uid": "prowler-m365-admincenter_users_admins_reduced_license_footprint-1708f51f-0264-4859-8eef-de250a7d07fd-global-NotForUseBreakGlass"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "id": "79d83cfe-dc19-4b29-b734-9494bf2cf171",
+                    "name": "NotForUseBreakGlass",
+                    "directory_roles": [
+                        "Global Administrator"
+                    ],
+                    "license": null,
+                    "user_type": null
+                }
+            },
+            "group": {
+                "name": "admincenter"
+            },
+            "labels": [],
+            "name": "NotForUseBreakGlass",
+            "type": "Active users",
+            "uid": "79d83cfe-dc19-4b29-b734-9494bf2cf171"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Assign Microsoft Entra ID P1 or P2 licenses to administrative accounts to participate in essential security services without enabling access to vulnerable applications.",
+        "references": [
+            "https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide"
+        ]
+    },
+    "risk_details": "Licensing administrative accounts with applications like email or collaborative tools increases their exposure to social engineering attacks and malicious content, putting privileged accounts at risk.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "User Phil Huang has administrative roles Global Reader and does not have a license.",
+    "metadata": {
+        "event_code": "admincenter_users_admins_reduced_license_footprint",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 3,
+    "severity": "Medium",
+    "status": "New",
+    "status_code": "PASS",
+    "status_detail": "User Phil Huang has administrative roles Global Reader and does not have a license.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts?view=o365-worldwide",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "1.1.4"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.3.2"
+            ],
+            "ISO27001-2022": [
+                "A.5.2",
+                "A.5.15",
+                "A.8.2",
+                "A.8.19",
+                "A.8.26"
+            ],
+            "CIS-6.0": [
+                "1.1.4"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Administrative accounts must use licenses with a reduced application footprint, such as Microsoft Entra ID P1 or P2, or avoid licenses entirely when possible. This minimizes the attack surface associated with privileged identities.",
+        "title": "Ensure administrative accounts use licenses with a reduced application footprint",
+        "types": [],
+        "uid": "prowler-m365-admincenter_users_admins_reduced_license_footprint-1708f51f-0264-4859-8eef-de250a7d07fd-global-Phil Huang"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "id": "9a344cdc-3e2b-41c9-bcc5-b8d0b6b129c3",
+                    "name": "Phil Huang",
+                    "directory_roles": [
+                        "Global Reader"
+                    ],
+                    "license": null,
+                    "user_type": null
+                }
+            },
+            "group": {
+                "name": "admincenter"
+            },
+            "labels": [],
+            "name": "Phil Huang",
+            "type": "Active users",
+            "uid": "9a344cdc-3e2b-41c9-bcc5-b8d0b6b129c3"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Assign Microsoft Entra ID P1 or P2 licenses to administrative accounts to participate in essential security services without enabling access to vulnerable applications.",
+        "references": [
+            "https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide"
+        ]
+    },
+    "risk_details": "Licensing administrative accounts with applications like email or collaborative tools increases their exposure to social engineering attacks and malicious content, putting privileged accounts at risk.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "There are 1 global administrators. It should be more than one and less than five.",
+    "metadata": {
+        "event_code": "admincenter_users_between_two_and_four_global_admins",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 3,
+    "severity": "Medium",
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "There are 1 global administrators. It should be more than one and less than five.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/best-practices#5-limit-the-number-of-global-administrators-to-less-than-5",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "1.1.3"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.3.1"
+            ],
+            "ISO27001-2022": [
+                "A.5.2",
+                "A.8.2"
+            ],
+            "CIS-6.0": [
+                "1.1.3"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Ensure that there are between two and four global administrators designated in your tenant. This ensures monitoring, redundancy, and reduces the risk associated with having too many privileged accounts.",
+        "title": "Ensure that between two and four global admins are designated",
+        "types": [],
+        "uid": "prowler-m365-admincenter_users_between_two_and_four_global_admins-1708f51f-0264-4859-8eef-de250a7d07fd-global-Global Administrator"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "id": "1f94658d-185d-4025-88f6-f5336ccd2e57",
+                    "name": "Global Administrator",
+                    "members": [
+                        {
+                            "id": "79d83cfe-dc19-4b29-b734-9494bf2cf171",
+                            "name": "NotForUseBreakGlass",
+                            "directory_roles": [
+                                "Global Administrator"
+                            ],
+                            "license": null,
+                            "user_type": null
+                        }
+                    ]
+                }
+            },
+            "group": {
+                "name": "admincenter"
+            },
+            "labels": [],
+            "name": "Global Administrator",
+            "type": "Active users",
+            "uid": "1f94658d-185d-4025-88f6-f5336ccd2e57"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Review the number of global administrators in your tenant. Add or remove global admins as necessary to ensure compliance with the recommended range of two to four.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/manage-roles-portal"
+        ]
+    },
+    "risk_details": "Having only one global administrator increases the risk of unmonitored actions and operational disruptions if that administrator is unavailable. Having more than four increases the likelihood of a breach through one of these highly privileged accounts.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "No Conditional Access Policy limits Entra Admin Center access to administrative roles.",
+    "metadata": {
+        "event_code": "entra_admin_portals_access_restriction",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 4,
+    "severity": "High",
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "No Conditional Access Policy limits Entra Admin Center access to administrative roles.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "ProwlerThreatScore-1.0": [
+                "1.1.18"
+            ],
+            "ISO27001-2022": [
+                "A.5.2",
+                "A.5.3",
+                "A.5.10",
+                "A.5.15",
+                "A.5.18",
+                "A.5.24",
+                "A.7.4",
+                "A.8.2",
+                "A.8.3"
+            ],
+            "CIS-6.0": [
+                "5.1.2.4"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Ensure that only administrative roles have access to Microsoft Admin Portals to prevent unauthorized changes, privilege escalation, and security misconfigurations.",
+        "title": "Ensure that only administrative roles have access to Microsoft Admin Portals",
+        "types": [],
+        "uid": "prowler-m365-entra_admin_portals_access_restriction-1708f51f-0264-4859-8eef-de250a7d07fd-global-Conditional Access Policies"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {}
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Conditional Access Policies",
+            "type": "Conditional Access Policy",
+            "uid": "conditionalAccessPolicies"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Enforce Conditional Access policies to restrict Microsoft Admin Portals to predefined administrative roles. Ensure that only necessary users have access to these portals, applying the principle of least privilege and conducting periodic access reviews to maintain security compliance.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview"
+        ]
+    },
+    "risk_details": "Allowing non-administrative users to access Microsoft Admin Portals increases the risk of unauthorized changes, privilege escalation, and potential security misconfigurations. Attackers could exploit these privileges to manipulate settings, disable security features, or access sensitive data.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "Conditional Access Policy 'Secure password change on high user risk for Microsoft partners and vendors' enforces MFA for administrative roles.",
+    "metadata": {
+        "event_code": "entra_admin_users_mfa_enabled",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 4,
+    "severity": "High",
+    "status": "New",
+    "status_code": "PASS",
+    "status_detail": "Conditional Access Policy 'Secure password change on high user risk for Microsoft partners and vendors' enforces MFA for administrative roles.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-admin-mfa",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "5.2.2.1"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.1.2",
+                "1.1.10"
+            ],
+            "ISO27001-2022": [
+                "A.5.2",
+                "A.5.3",
+                "A.5.17",
+                "A.5.24",
+                "A.8.2",
+                "A.8.5"
+            ],
+            "CIS-6.0": [
+                "5.2.2.1"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Ensure that multifactor authentication (MFA) is enabled for all users in administrative roles to enhance security and reduce the risk of unauthorized access.",
+        "title": "Ensure multifactor authentication is enabled for all users in administrative roles.",
+        "types": [],
+        "uid": "prowler-m365-entra_admin_users_mfa_enabled-1708f51f-0264-4859-8eef-de250a7d07fd-global-Secure password change on high user risk for Microsoft partners and vendors"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "d98328d4-c4ba-4de8-bc53-1d71faf0c10e": {
+                        "id": "d98328d4-c4ba-4de8-bc53-1d71faf0c10e",
+                        "display_name": "Secure password change on high user risk for Microsoft partners and vendors",
+                        "conditions": {
+                            "application_conditions": {
+                                "included_applications": [
+                                    "All"
+                                ],
+                                "excluded_applications": [],
+                                "included_user_actions": []
+                            },
+                            "user_conditions": {
+                                "included_groups": [],
+                                "excluded_groups": [],
+                                "included_users": [
+                                    "All"
+                                ],
+                                "excluded_users": [],
+                                "included_roles": [],
+                                "excluded_roles": []
+                            },
+                            "client_app_types": [
+                                "all"
+                            ],
+                            "user_risk_levels": [
+                                "high"
+                            ],
+                            "sign_in_risk_levels": []
+                        },
+                        "session_controls": {
+                            "persistent_browser": {
+                                "is_enabled": false,
+                                "mode": "always"
+                            },
+                            "sign_in_frequency": {
+                                "is_enabled": false
+                            }
+                        },
+                        "grant_controls": {
+                            "built_in_controls": [
+                                "mfa",
+                                "passwordChange"
+                            ],
+                            "operator": "AND"
+                        },
+                        "state": "enabled"
+                    },
+                    "eaa3d9be-735b-4b00-aa9a-f40dc47657ed": {
+                        "id": "eaa3d9be-735b-4b00-aa9a-f40dc47657ed",
+                        "display_name": "Reauthentication on signin risk for Microsoft partners and vendors",
+                        "conditions": {
+                            "application_conditions": {
+                                "included_applications": [
+                                    "All"
+                                ],
+                                "excluded_applications": [],
+                                "included_user_actions": []
+                            },
+                            "user_conditions": {
+                                "included_groups": [],
+                                "excluded_groups": [],
+                                "included_users": [
+                                    "All"
+                                ],
+                                "excluded_users": [],
+                                "included_roles": [],
+                                "excluded_roles": []
+                            },
+                            "client_app_types": [
+                                "all"
+                            ],
+                            "user_risk_levels": [],
+                            "sign_in_risk_levels": [
+                                "high",
+                                "medium",
+                                "low"
+                            ]
+                        },
+                        "session_controls": {
+                            "persistent_browser": {
+                                "is_enabled": false,
+                                "mode": "always"
+                            },
+                            "sign_in_frequency": {
+                                "is_enabled": true,
+                                "interval": "everyTime"
+                            }
+                        },
+                        "grant_controls": {
+                            "built_in_controls": [
+                                "mfa"
+                            ],
+                            "operator": "OR"
+                        },
+                        "state": "enabled"
+                    },
+                    "f9d18368-8f42-4d46-a421-fac7b3745071": {
+                        "id": "f9d18368-8f42-4d46-a421-fac7b3745071",
+                        "display_name": "Security info registration for Microsoft partners and vendors",
+                        "conditions": {
+                            "application_conditions": {
+                                "included_applications": [],
+                                "excluded_applications": [],
+                                "included_user_actions": [
+                                    "urn:user:registersecurityinfo"
+                                ]
+                            },
+                            "user_conditions": {
+                                "included_groups": [],
+                                "excluded_groups": [],
+                                "included_users": [
+                                    "All"
+                                ],
+                                "excluded_users": [],
+                                "included_roles": [],
+                                "excluded_roles": []
+                            },
+                            "client_app_types": [
+                                "all"
+                            ],
+                            "user_risk_levels": [],
+                            "sign_in_risk_levels": []
+                        },
+                        "session_controls": {
+                            "persistent_browser": {
+                                "is_enabled": false,
+                                "mode": "always"
+                            },
+                            "sign_in_frequency": {
+                                "is_enabled": false
+                            }
+                        },
+                        "grant_controls": {
+                            "built_in_controls": [
+                                "block"
+                            ],
+                            "operator": "OR"
+                        },
+                        "state": "enabled"
+                    },
+                    "c77ad74f-2740-4cae-a3b2-852bb34a45f6": {
+                        "id": "c77ad74f-2740-4cae-a3b2-852bb34a45f6",
+                        "display_name": "Multifactor authentication for Microsoft partners and vendors",
+                        "conditions": {
+                            "application_conditions": {
+                                "included_applications": [
+                                    "All"
+                                ],
+                                "excluded_applications": [],
+                                "included_user_actions": []
+                            },
+                            "user_conditions": {
+                                "included_groups": [],
+                                "excluded_groups": [],
+                                "included_users": [
+                                    "All"
+                                ],
+                                "excluded_users": [
+                                    "13be9a5b-1488-4654-913b-c1fecced5fa7"
+                                ],
+                                "included_roles": [],
+                                "excluded_roles": [
+                                    "d29b2b05-8046-44ba-8758-1e26182fcf32"
+                                ]
+                            },
+                            "client_app_types": [
+                                "all"
+                            ],
+                            "user_risk_levels": [],
+                            "sign_in_risk_levels": []
+                        },
+                        "session_controls": {
+                            "persistent_browser": {
+                                "is_enabled": false,
+                                "mode": "always"
+                            },
+                            "sign_in_frequency": {
+                                "is_enabled": false
+                            }
+                        },
+                        "grant_controls": {
+                            "built_in_controls": [
+                                "mfa"
+                            ],
+                            "operator": "OR"
+                        },
+                        "state": "enabled"
+                    }
+                }
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Secure password change on high user risk for Microsoft partners and vendors",
+            "type": "Conditional Access Policy",
+            "uid": "d98328d4-c4ba-4de8-bc53-1d71faf0c10e"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Enable MFA for all users in administrative roles using a Conditional Access policy in Microsoft Entra.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-admin-mfa"
+        ]
+    },
+    "risk_details": "Without MFA enabled for administrative roles, attackers could compromise privileged accounts with only a single authentication factor, increasing the risk of data breaches and unauthorized access to sensitive resources.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "No Conditional Access Policy requires Phishing-resistant MFA strength for admin users.",
+    "metadata": {
+        "event_code": "entra_admin_users_phishing_resistant_mfa_enabled",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 4,
+    "severity": "High",
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "No Conditional Access Policy requires Phishing-resistant MFA strength for admin users.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-admin-phish-resistant-mfa",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "5.2.2.5"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.1.5"
+            ],
+            "ISO27001-2022": [
+                "A.5.2",
+                "A.5.3",
+                "A.5.7",
+                "A.5.15",
+                "A.8.1",
+                "A.8.2",
+                "A.8.12"
+            ],
+            "CIS-6.0": [
+                "5.2.2.5"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "This check verifies that phishing-resistant MFA strength is required for all administrator accounts. Phishing-resistant MFA includes authentication methods that are resistant to phishing attacks and MFA fatigue attacks compared to weaker methods like SMS or push notifications.",
+        "title": "Ensure phishing-resistant MFA strength is required for all administrator accounts",
+        "types": [],
+        "uid": "prowler-m365-entra_admin_users_phishing_resistant_mfa_enabled-1708f51f-0264-4859-8eef-de250a7d07fd-global-Conditional Access Policies"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {}
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Conditional Access Policies",
+            "type": "Conditional Access Policy",
+            "uid": "conditionalAccessPolicies"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Require phishing-resistant MFA strength for all administrator accounts through Conditional Access policies. Enforce the use of FIDO2 security keys, Windows Hello for Business, or certificate-based authentication. Ensure administrators are pre-registered for these methods before enforcement to prevent lockouts. Maintain a break-glass account exempt from this policy for emergency access.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-admin-phish-resistant-mfa#create-a-conditional-access-policy"
+        ]
+    },
+    "risk_details": "Administrators using weaker MFA methods, such as SMS or push notifications, are vulnerable to phishing attacks and MFA fatigue attacks. Attackers can intercept codes or trick users into approving fraudulent authentication requests, leading to unauthorized access to critical systems.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "No Conditional Access Policy enforces sign-in frequency for admin users.",
+    "metadata": {
+        "event_code": "entra_admin_users_sign_in_frequency_enabled",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 4,
+    "severity": "High",
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "No Conditional Access Policy enforces sign-in frequency for admin users.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-session#sign-in-frequency",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "5.2.2.4"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.3.8"
+            ],
+            "ISO27001-2022": [
+                "A.5.2",
+                "A.5.3",
+                "A.5.17",
+                "A.7.4",
+                "A.8.2",
+                "A.8.5"
+            ],
+            "CIS-6.0": [
+                "5.2.2.11"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Ensure Sign-in frequency periodic reauthentication is enabled and properly configured to reduce the risk of unauthorized access and session hijacking.",
+        "title": "Ensure Sign-in frequency periodic reauthentication is enabled and properly configured.",
+        "types": [],
+        "uid": "prowler-m365-entra_admin_users_sign_in_frequency_enabled-1708f51f-0264-4859-8eef-de250a7d07fd-global-Conditional Access Policies"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {}
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Conditional Access Policies",
+            "type": "Conditional Access Policy",
+            "uid": "conditionalAccessPolicies"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Enforce a sign-in frequency limit of no more than 4 hours for E3 tenants (or 24 hours for E5 with Privileged Identity Management) and set browser sessions to Never persistent. This ensures that administrative users are regularly reauthenticated, reducing the risk of prolonged unauthorized access and mitigating session hijacking threats.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-session-lifetime#user-sign-in-frequency"
+        ]
+    },
+    "risk_details": "Allowing persistent browser sessions and long sign-in frequencies for administrative users increases the risk of unauthorized access. Attackers could exploit session persistence to maintain access to an admin account without reauthentication, increasing the likelihood of account compromise, especially in cases of credential theft or session hijacking.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "No dynamic group for guest users was found in Microsoft Entra.",
+    "metadata": {
+        "event_code": "entra_dynamic_group_for_guests_created",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 3,
+    "severity": "Medium",
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "No dynamic group for guest users was found in Microsoft Entra.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/identity/users/groups-create-rule",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "5.1.3.1"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.2.2"
+            ],
+            "CIS-6.0": [
+                "5.1.3.1"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Ensure that a dynamic group is created for guest users in Microsoft Entra to enforce conditional access policies and security controls automatically.",
+        "title": "Ensure a dynamic group for guest users is created.",
+        "types": [],
+        "uid": "prowler-m365-entra_dynamic_group_for_guests_created-1708f51f-0264-4859-8eef-de250a7d07fd-global-Group"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {}
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Group",
+            "type": "Group Settings",
+            "uid": "group"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Create a dynamic group for guest users to automate policy enforcement and access control.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/identity/users/groups-create-rule"
+        ]
+    },
+    "risk_details": "Without a dynamic group for guest users, administrators may need to manually manage access controls, leading to potential security gaps and inconsistent policy enforcement.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "Conditional Access Policy 'Reauthentication on signin risk for Microsoft partners and vendors' is a sign-in risk based Identity Protection Policy and does protect against high and medium risk potential sign-in attempts.",
+    "metadata": {
+        "event_code": "entra_identity_protection_sign_in_risk_enabled",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 3,
+    "severity": "Medium",
+    "status": "New",
+    "status_code": "PASS",
+    "status_detail": "Conditional Access Policy 'Reauthentication on signin risk for Microsoft partners and vendors' is a sign-in risk based Identity Protection Policy and does protect against high and medium risk potential sign-in attempts.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+        "categories": [
+            "e5"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "5.2.2.7"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.2.5"
+            ],
+            "ISO27001-2022": [
+                "A.5.1",
+                "A.5.7",
+                "A.5.19",
+                "A.5.21",
+                "A.5.34",
+                "A.5.36",
+                "A.8.5",
+                "A.8.30"
+            ],
+            "CIS-6.0": [
+                "5.2.2.7"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Ensure that Identity Protection sign-in risk policies are enabled to detect and respond to suspicious high and medium risk login attempts in real time.",
+        "title": "Ensure that Identity Protection sign-in risk policies are enabled",
+        "types": [],
+        "uid": "prowler-m365-entra_identity_protection_sign_in_risk_enabled-1708f51f-0264-4859-8eef-de250a7d07fd-global-Reauthentication on signin risk for Microsoft partners and vendors"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "id": "eaa3d9be-735b-4b00-aa9a-f40dc47657ed",
+                    "display_name": "Reauthentication on signin risk for Microsoft partners and vendors",
+                    "conditions": {
+                        "application_conditions": {
+                            "included_applications": [
+                                "All"
+                            ],
+                            "excluded_applications": [],
+                            "included_user_actions": []
+                        },
+                        "user_conditions": {
+                            "included_groups": [],
+                            "excluded_groups": [],
+                            "included_users": [
+                                "All"
+                            ],
+                            "excluded_users": [],
+                            "included_roles": [],
+                            "excluded_roles": []
+                        },
+                        "client_app_types": [
+                            "all"
+                        ],
+                        "user_risk_levels": [],
+                        "sign_in_risk_levels": [
+                            "high",
+                            "medium",
+                            "low"
+                        ]
+                    },
+                    "session_controls": {
+                        "persistent_browser": {
+                            "is_enabled": false,
+                            "mode": "always"
+                        },
+                        "sign_in_frequency": {
+                            "is_enabled": true,
+                            "frequency": null,
+                            "type": null,
+                            "interval": "everyTime"
+                        }
+                    },
+                    "grant_controls": {
+                        "built_in_controls": [
+                            "mfa"
+                        ],
+                        "operator": "OR",
+                        "authentication_strength": null
+                    },
+                    "state": "enabled"
+                }
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Reauthentication on signin risk for Microsoft partners and vendors",
+            "type": "Conditional Access Policy",
+            "uid": "eaa3d9be-735b-4b00-aa9a-f40dc47657ed"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Enable Identity Protection sign-in risk policies to detect and respond to suspicious login attempts in real time. Configure Conditional Access to require MFA for risky sign-ins and ensure all users are enrolled in MFA to prevent account lockouts. Regularly review sign-in risk reports to identify and mitigate potential security threats.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies"
+        ]
+    },
+    "risk_details": "Without Identity Protection sign-in risk policies enabled, suspicious sign-in attempts may go unnoticed, allowing attackers to access accounts using stolen or compromised credentials. This increases the risk of unauthorized access, data breaches, and privilege escalation.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "Conditional Access Policy 'Secure password change on high user risk for Microsoft partners and vendors' is a user risk based Identity Protection Policy and does protect against high risk potential account compromises.",
+    "metadata": {
+        "event_code": "entra_identity_protection_user_risk_enabled",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 3,
+    "severity": "Medium",
+    "status": "New",
+    "status_code": "PASS",
+    "status_detail": "Conditional Access Policy 'Secure password change on high user risk for Microsoft partners and vendors' is a user risk based Identity Protection Policy and does protect against high risk potential account compromises.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+        "categories": [
+            "e5"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "5.2.2.6"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.2.4"
+            ],
+            "ISO27001-2022": [
+                "A.5.1",
+                "A.5.7",
+                "A.5.19",
+                "A.5.21",
+                "A.5.34",
+                "A.5.36",
+                "A.8.30"
+            ],
+            "CIS-6.0": [
+                "5.2.2.6"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Ensure that Identity Protection user risk policies are enabled to detect and respond to high risk potential account compromises.",
+        "title": "Ensure that Identity Protection user risk policies are enabled",
+        "types": [],
+        "uid": "prowler-m365-entra_identity_protection_user_risk_enabled-1708f51f-0264-4859-8eef-de250a7d07fd-global-Secure password change on high user risk for Microsoft partners and vendors"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "id": "d98328d4-c4ba-4de8-bc53-1d71faf0c10e",
+                    "display_name": "Secure password change on high user risk for Microsoft partners and vendors",
+                    "conditions": {
+                        "application_conditions": {
+                            "included_applications": [
+                                "All"
+                            ],
+                            "excluded_applications": [],
+                            "included_user_actions": []
+                        },
+                        "user_conditions": {
+                            "included_groups": [],
+                            "excluded_groups": [],
+                            "included_users": [
+                                "All"
+                            ],
+                            "excluded_users": [],
+                            "included_roles": [],
+                            "excluded_roles": []
+                        },
+                        "client_app_types": [
+                            "all"
+                        ],
+                        "user_risk_levels": [
+                            "high"
+                        ],
+                        "sign_in_risk_levels": []
+                    },
+                    "session_controls": {
+                        "persistent_browser": {
+                            "is_enabled": false,
+                            "mode": "always"
+                        },
+                        "sign_in_frequency": {
+                            "is_enabled": false,
+                            "frequency": null,
+                            "type": null,
+                            "interval": null
+                        }
+                    },
+                    "grant_controls": {
+                        "built_in_controls": [
+                            "mfa",
+                            "passwordChange"
+                        ],
+                        "operator": "AND",
+                        "authentication_strength": null
+                    },
+                    "state": "enabled"
+                }
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Secure password change on high user risk for Microsoft partners and vendors",
+            "type": "Conditional Access Policy",
+            "uid": "d98328d4-c4ba-4de8-bc53-1d71faf0c10e"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Enable Identity Protection user risk policies to detect and respond to potential account compromises. Configure Conditional Access policies to enforce MFA or password resets when a high user risk level is detected. Regularly review the Risky Users section to assess potential threats before enforcing strict access controls.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies"
+        ]
+    },
+    "risk_details": "Without Identity Protection user risk policies enabled, compromised accounts may go undetected, allowing attackers to exploit breached credentials and gain unauthorized access. The absence of automated responses to user risk levels increases the likelihood of security incidents, such as data breaches or privilege escalation.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "No Conditional Access Policy enforces Every Time sign-in frequency for Intune Enrollment.",
+    "metadata": {
+        "event_code": "entra_intune_enrollment_sign_in_frequency_every_time",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 4,
+    "severity": "High",
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "No Conditional Access Policy enforces Every Time sign-in frequency for Intune Enrollment.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/deployment-guide-enrollment",
+        "categories": [
+            "e3",
+            "e5"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-6.0": [
+                "5.2.3.1"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Ensure that Conditional Access policies enforce sign-in frequency to Every time for Microsoft Intune Enrollment Application.",
+        "title": "Ensure sign-in frequency for Intune Enrollment is set to every time",
+        "types": [],
+        "uid": "prowler-m365-entra_intune_enrollment_sign_in_frequency_every_time-1708f51f-0264-4859-8eef-de250a7d07fd-global-Conditional Access Policies"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {}
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Conditional Access Policies",
+            "type": "Conditional Access Policy",
+            "uid": "conditionalAccessPolicies"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Configure a Conditional Access policy that targets Microsoft Intune Enrollment and enforces sign-in frequency to 'Every time'. This ensures that users must reauthenticate for each Intune enrollment action, reducing the risk of unauthorized device enrollment using compromised credentials. Note: Microsoft accounts for a five-minute clock skew when 'every time' is selected, ensuring users are not prompted more frequently than once every five minutes.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-session#sign-in-frequency"
+        ]
+    },
+    "risk_details": "If not enforced, attackers with compromised credentials may enroll a new device into Intune and gain persistent and elevated access through a bypass of compliance-based Conditional Access rules.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "No Conditional Access Policy blocks legacy authentication.",
+    "metadata": {
+        "event_code": "entra_legacy_authentication_blocked",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 5,
+    "severity": "Critical",
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "No Conditional Access Policy blocks legacy authentication.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-legacy-authentication",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "5.2.2.3"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.1.4"
+            ],
+            "ISO27001-2022": [
+                "A.5.17",
+                "A.5.36"
+            ],
+            "CIS-6.0": [
+                "5.2.2.3"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Ensure that Conditional Access policy blocks legacy authentication in Microsoft Entra ID to enforce modern authentication methods and protect against credential-stuffing and brute-force attacks.",
+        "title": "Ensure that Conditional Access policy blocks legacy authentication",
+        "types": [],
+        "uid": "prowler-m365-entra_legacy_authentication_blocked-1708f51f-0264-4859-8eef-de250a7d07fd-global-Conditional Access Policies"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {}
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Conditional Access Policies",
+            "type": "Conditional Access Policy",
+            "uid": "conditionalAccessPolicies"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Enforce Conditional Access policies to block legacy authentication across all users in Microsoft Entra ID. Ensure all applications and devices use modern authentication methods such as OAuth 2.0. For necessary exceptions (e.g., multifunction printers), configure secure alternatives following Microsoft's mail flow best practices.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-legacy-authentication"
+        ]
+    },
+    "risk_details": "Legacy authentication protocols do not support MFA, making them vulnerable to credential-stuffing and brute-force attacks. Attackers commonly exploit these protocols to bypass security controls and gain unauthorized access.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "No Conditional Access Policy requires a managed device for authentication.",
+    "metadata": {
+        "event_code": "entra_managed_device_required_for_authentication",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 5,
+    "severity": "Critical",
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "No Conditional Access Policy requires a managed device for authentication.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "5.2.2.10"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.1.6"
+            ],
+            "ISO27001-2022": [
+                "A.5.17",
+                "A.8.1",
+                "A.8.5"
+            ],
+            "CIS-6.0": [
+                "5.2.2.9"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Ensure that only managed devices are required for authentication to reduce the risk of unauthorized access from unsecured or unmanaged devices.",
+        "title": "Ensure that only managed devices are required for authentication",
+        "types": [],
+        "uid": "prowler-m365-entra_managed_device_required_for_authentication-1708f51f-0264-4859-8eef-de250a7d07fd-global-Conditional Access Policies"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {}
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Conditional Access Policies",
+            "type": "Conditional Access Policy",
+            "uid": "conditionalAccessPolicies"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Enforce Conditional Access policies requiring authentication only from managed devices. Configure policies to allow access only from Entra hybrid joined or Intune-compliant devices. This ensures that only secure, policy-enforced endpoints can access corporate resources, reducing the risk of credential theft and unauthorized access.",
+        "references": [
+            "https://learn.microsoft.com/en-us/mem/intune/protect/create-conditional-access-intune"
+        ]
+    },
+    "risk_details": "Allowing authentication from unmanaged devices increases the attack surface, as these devices may lack security controls, endpoint detection, and compliance policies. Attackers could leverage compromised credentials from unsecured devices to gain unauthorized access to corporate resources.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "No Conditional Access Policy requires a managed device for MFA registration.",
+    "metadata": {
+        "event_code": "entra_managed_device_required_for_mfa_registration",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 5,
+    "severity": "Critical",
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "No Conditional Access Policy requires a managed device for MFA registration.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "5.2.2.11"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.1.7"
+            ],
+            "ISO27001-2022": [
+                "A.8.1"
+            ],
+            "CIS-6.0": [
+                "5.2.2.10"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Ensure that only managed devices are required for MFA registration. This ensures that users enroll MFA using secure, organization-controlled devices.",
+        "title": "Ensure that only managed devices are required for MFA registration",
+        "types": [],
+        "uid": "prowler-m365-entra_managed_device_required_for_mfa_registration-1708f51f-0264-4859-8eef-de250a7d07fd-global-Conditional Access Policies"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {}
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Conditional Access Policies",
+            "type": "Conditional Access Policy",
+            "uid": "conditionalAccessPolicies"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Enforce MFA registration only from managed devices by requiring compliance through Intune or Entra hybrid join. This ensures that users enroll MFA using secure, organization-controlled devices.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-all-users-device-registration"
+        ]
+    },
+    "risk_details": "If users are allowed to register MFA on unmanaged or potentially compromised devices, attackers with stolen credentials may register their own MFA methods, effectively locking out legitimate users and taking over accounts. This increases the risk of unauthorized access, data breaches, and privilege escalation.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "Password hash synchronization is not enabled for hybrid Microsoft Entra deployments.",
+    "metadata": {
+        "event_code": "entra_password_hash_sync_enabled",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 3,
+    "severity": "Medium",
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "Password hash synchronization is not enabled for hybrid Microsoft Entra deployments.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/whatis-phs",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "Applies only to hybrid Microsoft Entra deployments using Entra Connect sync and does not apply to federated domains.",
+        "compliance": {
+            "CIS-4.0": [
+                "5.1.8.1"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "4.1.2"
+            ],
+            "CIS-6.0": [
+                "5.1.8.1"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Ensure that password hash synchronization is enabled in hybrid Microsoft Entra deployments to facilitate seamless authentication and leaked credential protection.",
+        "title": "Ensure that password hash sync is enabled for hybrid deployments.",
+        "types": [],
+        "uid": "prowler-m365-entra_password_hash_sync_enabled-1708f51f-0264-4859-8eef-de250a7d07fd-global-\u7a3b\u8349\u4eba\u8a08\u756b"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "id": "1708f51f-0264-4859-8eef-de250a7d07fd",
+                    "name": "\u7a3b\u8349\u4eba\u8a08\u756b",
+                    "on_premises_sync_enabled": false
+                }
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "\u7a3b\u8349\u4eba\u8a08\u756b",
+            "type": "Organization Settings",
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Enable password hash synchronization in Microsoft Entra Connect to streamline authentication and enhance security monitoring.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/whatis-phs"
+        ]
+    },
+    "risk_details": "If password hash synchronization is not enabled, users may need to maintain multiple passwords, increasing security risks. Additionally, leaked credential detection for hybrid accounts would not be available, reducing the organization's ability to prevent account compromises.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "Tenant creation is disabled for non-admin users.",
+    "metadata": {
+        "event_code": "entra_policy_ensure_default_user_cannot_create_tenants",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 4,
+    "severity": "High",
+    "status": "New",
+    "status_code": "PASS",
+    "status_detail": "Tenant creation is disabled for non-admin users.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/fundamentals/users-default-permissions",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "5.1.2.3"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.3.4"
+            ],
+            "ISO27001-2022": [
+                "A.5.2",
+                "A.5.3",
+                "A.5.36",
+                "A.8.2"
+            ],
+            "CIS-6.0": [
+                "5.1.2.3"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Require administrators or appropriately delegated users to create new tenants.",
+        "title": "Ensure that 'Restrict non-admin users from creating tenants' is set to 'Yes'",
+        "types": [],
+        "uid": "prowler-m365-entra_policy_ensure_default_user_cannot_create_tenants-1708f51f-0264-4859-8eef-de250a7d07fd-global-Authorization Policy"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "id": "authorizationPolicy",
+                    "name": "Authorization Policy",
+                    "description": "Used to manage authorization related settings across the company.",
+                    "default_user_role_permissions": {
+                        "allowed_to_create_apps": true,
+                        "allowed_to_create_security_groups": true,
+                        "allowed_to_create_tenants": false,
+                        "allowed_to_read_bitlocker_keys_for_owned_device": true,
+                        "allowed_to_read_other_users": true,
+                        "odata_type": null,
+                        "permission_grant_policies_assigned": [
+                            "ManagePermissionGrantsForSelf.microsoft-user-default-allow-consent-apps",
+                            "ManagePermissionGrantsForSelf.microsoft-user-default-recommended",
+                            "ManagePermissionGrantsForOwnedResource.microsoft-dynamically-managed-permissions-for-chat",
+                            "ManagePermissionGrantsForOwnedResource.microsoft-dynamically-managed-permissions-for-team"
+                        ]
+                    },
+                    "guest_invite_settings": "adminsAndGuestInviters",
+                    "guest_user_role_id": "10dae51f-b6af-4016-8d66-8c2a99b929b3"
+                }
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Authorization Policy",
+            "type": "Authorization Policy",
+            "uid": "authorizationPolicy"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Enforcing this setting will ensure that only authorized users are able to create new tenants.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#tenant-creator"
+        ]
+    },
+    "risk_details": "It is recommended to only allow an administrator to create new tenants. This prevent users from creating new Azure AD or Azure AD B2C tenants and ensures that only authorized users are able to do so.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "Guest invitations are restricted to users with specific administrative roles only.",
+    "metadata": {
+        "event_code": "entra_policy_guest_invite_only_for_admin_roles",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 3,
+    "severity": "Medium",
+    "status": "New",
+    "status_code": "PASS",
+    "status_detail": "Guest invitations are restricted to users with specific administrative roles only.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/external-id/external-collaboration-settings-configure",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "A more restrictive setting is acceptable, but the minimum requirement is limiting invitations to admins and Guest Inviters.",
+        "compliance": {
+            "CIS-4.0": [
+                "5.1.6.3"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.3.7"
+            ],
+            "ISO27001-2022": [
+                "A.5.2",
+                "A.5.3",
+                "A.5.24",
+                "A.5.36",
+                "A.8.2"
+            ],
+            "CIS-6.0": [
+                "5.1.6.3"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Restrict invitations to users with specific administrative roles only.",
+        "title": "Ensure that 'Guest invite restrictions' is set to 'Only users assigned to specific admin roles can invite guest users'",
+        "types": [],
+        "uid": "prowler-m365-entra_policy_guest_invite_only_for_admin_roles-1708f51f-0264-4859-8eef-de250a7d07fd-global-Authorization Policy"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "id": "authorizationPolicy",
+                    "name": "Authorization Policy",
+                    "description": "Used to manage authorization related settings across the company.",
+                    "default_user_role_permissions": {
+                        "allowed_to_create_apps": true,
+                        "allowed_to_create_security_groups": true,
+                        "allowed_to_create_tenants": false,
+                        "allowed_to_read_bitlocker_keys_for_owned_device": true,
+                        "allowed_to_read_other_users": true,
+                        "odata_type": null,
+                        "permission_grant_policies_assigned": [
+                            "ManagePermissionGrantsForSelf.microsoft-user-default-allow-consent-apps",
+                            "ManagePermissionGrantsForSelf.microsoft-user-default-recommended",
+                            "ManagePermissionGrantsForOwnedResource.microsoft-dynamically-managed-permissions-for-chat",
+                            "ManagePermissionGrantsForOwnedResource.microsoft-dynamically-managed-permissions-for-team"
+                        ]
+                    },
+                    "guest_invite_settings": "adminsAndGuestInviters",
+                    "guest_user_role_id": "10dae51f-b6af-4016-8d66-8c2a99b929b3"
+                }
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Authorization Policy",
+            "type": "Authorization Policy",
+            "uid": "authorizationPolicy"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Restrict guest user invitations to only designated administrators or the Guest Inviter role to enhance security.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#guest-inviter"
+        ]
+    },
+    "risk_details": "Restricting invitations to users with specific administrator roles ensures that only authorized accounts have access to cloud resources. This helps to maintain 'Need to Know' permissions and prevents inadvertent access to data. By default the setting Guest invite restrictions is set to Anyone in the organization can invite guest users including guests and non-admins. This would allow anyone within the organization to invite guests and non-admins to the tenant, posing a security risk.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "Guest user access is restricted to properties and memberships of their own directory objects",
+    "metadata": {
+        "event_code": "entra_policy_guest_users_access_restrictions",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 3,
+    "severity": "Medium",
+    "status": "New",
+    "status_code": "PASS",
+    "status_detail": "Guest user access is restricted to properties and memberships of their own directory objects",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/identity/users/users-restrict-guest-permissions",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "Either of the two restrictive settings ensures compliance. The most restrictive setting prevents guests from viewing other directory objects entirely.",
+        "compliance": {
+            "CIS-4.0": [
+                "5.1.6.2"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.3.6"
+            ],
+            "ISO27001-2022": [
+                "A.5.10",
+                "A.5.15",
+                "A.5.18",
+                "A.5.36",
+                "A.7.4",
+                "A.8.3"
+            ],
+            "CIS-6.0": [
+                "5.1.6.2"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Limit guest user permissions.",
+        "title": "Ensure That 'Guest users access restrictions' is set to 'Guest user access is restricted to properties and memberships of their own directory objects'",
+        "types": [],
+        "uid": "prowler-m365-entra_policy_guest_users_access_restrictions-1708f51f-0264-4859-8eef-de250a7d07fd-global-Authorization Policy"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "id": "authorizationPolicy",
+                    "name": "Authorization Policy",
+                    "description": "Used to manage authorization related settings across the company.",
+                    "default_user_role_permissions": {
+                        "allowed_to_create_apps": true,
+                        "allowed_to_create_security_groups": true,
+                        "allowed_to_create_tenants": false,
+                        "allowed_to_read_bitlocker_keys_for_owned_device": true,
+                        "allowed_to_read_other_users": true,
+                        "odata_type": null,
+                        "permission_grant_policies_assigned": [
+                            "ManagePermissionGrantsForSelf.microsoft-user-default-allow-consent-apps",
+                            "ManagePermissionGrantsForSelf.microsoft-user-default-recommended",
+                            "ManagePermissionGrantsForOwnedResource.microsoft-dynamically-managed-permissions-for-chat",
+                            "ManagePermissionGrantsForOwnedResource.microsoft-dynamically-managed-permissions-for-team"
+                        ]
+                    },
+                    "guest_invite_settings": "adminsAndGuestInviters",
+                    "guest_user_role_id": "10dae51f-b6af-4016-8d66-8c2a99b929b3"
+                }
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Authorization Policy",
+            "type": "Authorization Policy",
+            "uid": "authorizationPolicy"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Restrict guest user access in Microsoft Entra to limit the exposure of directory objects and reduce security risks.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/fundamentals/users-default-permissions#member-and-guest-users"
+        ]
+    },
+    "risk_details": "Limiting guest access ensures that guest accounts do not have permission for certain directory tasks, such as enumerating users, groups or other directory resources, and cannot be assigned to administrative roles in your directory. Guest access has three levels of restriction. 1. Guest users have the same access as members (most inclusive), 2. Guest users have limited access to properties and memberships of directory objects (default value), 3. Guest user access is restricted to properties and memberships of their own directory objects (most restrictive). The recommended option is the 3rd, most restrictive: 'Guest user access is restricted to their own directory object'.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "Entra allows users to consent apps accessing company data on their behalf.",
+    "metadata": {
+        "event_code": "entra_policy_restricts_user_consent_for_apps",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 4,
+    "severity": "High",
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "Entra allows users to consent apps accessing company data on their behalf.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-gb/entra/identity/enterprise-apps/configure-user-consent?pivots=portal",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "Enforcing this setting may create additional requests that administrators need to review.",
+        "compliance": {
+            "CIS-4.0": [
+                "5.1.5.1"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.3.5"
+            ],
+            "ISO27001-2022": [
+                "A.5.36",
+                "A.8.18",
+                "A.8.26"
+            ],
+            "CIS-6.0": [
+                "5.1.5.1"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Require administrators to provide consent for applications before use.",
+        "title": "Ensure 'User consent for applications' is set to 'Do not allow user consent'",
+        "types": [],
+        "uid": "prowler-m365-entra_policy_restricts_user_consent_for_apps-1708f51f-0264-4859-8eef-de250a7d07fd-global-Authorization Policy"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "id": "authorizationPolicy",
+                    "name": "Authorization Policy",
+                    "description": "Used to manage authorization related settings across the company.",
+                    "default_user_role_permissions": {
+                        "allowed_to_create_apps": true,
+                        "allowed_to_create_security_groups": true,
+                        "allowed_to_create_tenants": false,
+                        "allowed_to_read_bitlocker_keys_for_owned_device": true,
+                        "allowed_to_read_other_users": true,
+                        "odata_type": null,
+                        "permission_grant_policies_assigned": [
+                            "ManagePermissionGrantsForSelf.microsoft-user-default-allow-consent-apps",
+                            "ManagePermissionGrantsForSelf.microsoft-user-default-recommended",
+                            "ManagePermissionGrantsForOwnedResource.microsoft-dynamically-managed-permissions-for-chat",
+                            "ManagePermissionGrantsForOwnedResource.microsoft-dynamically-managed-permissions-for-team"
+                        ]
+                    },
+                    "guest_invite_settings": "adminsAndGuestInviters",
+                    "guest_user_role_id": "10dae51f-b6af-4016-8d66-8c2a99b929b3"
+                }
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Authorization Policy",
+            "type": "Authorization Policy",
+            "uid": "authorizationPolicy"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Disable user consent for applications in the Microsoft Entra admin center. This ensures that end users and group owners cannot grant consent to applications, requiring administrator approval for all future consent operations, thereby reducing the risk of unauthorized access to company data.",
+        "references": [
+            "https://learn.microsoft.com/en-gb/entra/identity/enterprise-apps/configure-user-consent?pivots=portal"
+        ]
+    },
+    "risk_details": "If Microsoft Entra ID is running as an identity provider for third-party applications, permissions and consent should be limited to administrators or pre-approved. Malicious applications may attempt to exfiltrate data or abuse privileged user accounts.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "App creation is not disabled for non-admin users.",
+    "metadata": {
+        "event_code": "entra_thirdparty_integrated_apps_not_allowed",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 4,
+    "severity": "High",
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "App creation is not disabled for non-admin users.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/identity-platform/how-applications-are-added#who-has-permission-to-add-applications-to-my-microsoft-entra-instance",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "Enforcing this setting will create additional requests for approval that will need to be addressed by an administrator. If permissions are delegated, a user may approve a malevolent third party application, potentially giving it access to your data.",
+        "compliance": {
+            "CIS-4.0": [
+                "5.1.2.2"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.3.3"
+            ],
+            "ISO27001-2022": [
+                "A.8.18",
+                "A.8.26"
+            ],
+            "CIS-6.0": [
+                "5.1.6.1"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Require administrators or appropriately delegated users to register third-party applications.",
+        "title": "Ensure third party integrated applications are not allowed",
+        "types": [],
+        "uid": "prowler-m365-entra_thirdparty_integrated_apps_not_allowed-1708f51f-0264-4859-8eef-de250a7d07fd-global-Authorization Policy"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "id": "authorizationPolicy",
+                    "name": "Authorization Policy",
+                    "description": "Used to manage authorization related settings across the company.",
+                    "default_user_role_permissions": {
+                        "allowed_to_create_apps": true,
+                        "allowed_to_create_security_groups": true,
+                        "allowed_to_create_tenants": false,
+                        "allowed_to_read_bitlocker_keys_for_owned_device": true,
+                        "allowed_to_read_other_users": true,
+                        "odata_type": null,
+                        "permission_grant_policies_assigned": [
+                            "ManagePermissionGrantsForSelf.microsoft-user-default-allow-consent-apps",
+                            "ManagePermissionGrantsForSelf.microsoft-user-default-recommended",
+                            "ManagePermissionGrantsForOwnedResource.microsoft-dynamically-managed-permissions-for-chat",
+                            "ManagePermissionGrantsForOwnedResource.microsoft-dynamically-managed-permissions-for-team"
+                        ]
+                    },
+                    "guest_invite_settings": "adminsAndGuestInviters",
+                    "guest_user_role_id": "10dae51f-b6af-4016-8d66-8c2a99b929b3"
+                }
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Authorization Policy",
+            "type": "User settings",
+            "uid": "authorizationPolicy"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Disable third-party integrated application permissions unless explicitly required. If third-party applications are necessary, implement strict approval processes and security controls to mitigate risks associated with external integrations.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/delegate-app-roles#restrict-who-can-create-applications"
+        ]
+    },
+    "risk_details": "It is recommended to only allow an administrator to register custom-developed applications. This ensures that the application undergoes a formal security review and approval process prior to exposing Azure Active Directory data. Certain users like developers or other high-request users may also be delegated permissions to prevent them from waiting on an administrative user. Your organization should review your policies and decide your needs.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+},{
+    "message": "Conditional Access Policy 'Secure password change on high user risk for Microsoft partners and vendors' enforces MFA for all users.",
+    "metadata": {
+        "event_code": "entra_users_mfa_enabled",
+        "product": {
+            "name": "Prowler",
+            "uid": "prowler",
+            "vendor_name": "Prowler",
+            "version": "5.17.1"
+        },
+        "profiles": [
+            "cloud",
+            "datetime"
+        ],
+        "version": "1.5.0"
+    },
+    "severity_id": 5,
+    "severity": "Critical",
+    "status": "New",
+    "status_code": "PASS",
+    "status_detail": "Conditional Access Policy 'Secure password change on high user risk for Microsoft partners and vendors' enforces MFA for all users.",
+    "status_id": 1,
+    "unmapped": {
+        "related_url": "https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-enable-azure-mfa",
+        "categories": [
+            "e3"
+        ],
+        "depends_on": [],
+        "related_to": [],
+        "additional_urls": [],
+        "notes": "",
+        "compliance": {
+            "CIS-4.0": [
+                "5.2.2.2"
+            ],
+            "ProwlerThreatScore-1.0": [
+                "1.1.3",
+                "1.1.11"
+            ],
+            "ISO27001-2022": [
+                "A.5.17",
+                "A.8.1",
+                "A.8.5"
+            ],
+            "CIS-6.0": [
+                "5.1.2.1",
+                "5.2.2.2"
+            ]
+        }
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+        "created_time": 1770168489,
+        "created_time_dt": "2026-02-04T09:28:09.310948",
+        "desc": "Ensure that multifactor authentication (MFA) is enabled for all users to enhance security and reduce the risk of unauthorized access.",
+        "title": "Ensure multifactor authentication is enabled for all users.",
+        "types": [],
+        "uid": "prowler-m365-entra_users_mfa_enabled-1708f51f-0264-4859-8eef-de250a7d07fd-global-Secure password change on high user risk for Microsoft partners and vendors"
+    },
+    "resources": [
+        {
+            "region": "global",
+            "data": {
+                "details": "",
+                "metadata": {
+                    "d98328d4-c4ba-4de8-bc53-1d71faf0c10e": {
+                        "id": "d98328d4-c4ba-4de8-bc53-1d71faf0c10e",
+                        "display_name": "Secure password change on high user risk for Microsoft partners and vendors",
+                        "conditions": {
+                            "application_conditions": {
+                                "included_applications": [
+                                    "All"
+                                ],
+                                "excluded_applications": [],
+                                "included_user_actions": []
+                            },
+                            "user_conditions": {
+                                "included_groups": [],
+                                "excluded_groups": [],
+                                "included_users": [
+                                    "All"
+                                ],
+                                "excluded_users": [],
+                                "included_roles": [],
+                                "excluded_roles": []
+                            },
+                            "client_app_types": [
+                                "all"
+                            ],
+                            "user_risk_levels": [
+                                "high"
+                            ],
+                            "sign_in_risk_levels": []
+                        },
+                        "session_controls": {
+                            "persistent_browser": {
+                                "is_enabled": false,
+                                "mode": "always"
+                            },
+                            "sign_in_frequency": {
+                                "is_enabled": false
+                            }
+                        },
+                        "grant_controls": {
+                            "built_in_controls": [
+                                "mfa",
+                                "passwordChange"
+                            ],
+                            "operator": "AND"
+                        },
+                        "state": "enabled"
+                    },
+                    "eaa3d9be-735b-4b00-aa9a-f40dc47657ed": {
+                        "id": "eaa3d9be-735b-4b00-aa9a-f40dc47657ed",
+                        "display_name": "Reauthentication on signin risk for Microsoft partners and vendors",
+                        "conditions": {
+                            "application_conditions": {
+                                "included_applications": [
+                                    "All"
+                                ],
+                                "excluded_applications": [],
+                                "included_user_actions": []
+                            },
+                            "user_conditions": {
+                                "included_groups": [],
+                                "excluded_groups": [],
+                                "included_users": [
+                                    "All"
+                                ],
+                                "excluded_users": [],
+                                "included_roles": [],
+                                "excluded_roles": []
+                            },
+                            "client_app_types": [
+                                "all"
+                            ],
+                            "user_risk_levels": [],
+                            "sign_in_risk_levels": [
+                                "high",
+                                "medium",
+                                "low"
+                            ]
+                        },
+                        "session_controls": {
+                            "persistent_browser": {
+                                "is_enabled": false,
+                                "mode": "always"
+                            },
+                            "sign_in_frequency": {
+                                "is_enabled": true,
+                                "interval": "everyTime"
+                            }
+                        },
+                        "grant_controls": {
+                            "built_in_controls": [
+                                "mfa"
+                            ],
+                            "operator": "OR"
+                        },
+                        "state": "enabled"
+                    },
+                    "f9d18368-8f42-4d46-a421-fac7b3745071": {
+                        "id": "f9d18368-8f42-4d46-a421-fac7b3745071",
+                        "display_name": "Security info registration for Microsoft partners and vendors",
+                        "conditions": {
+                            "application_conditions": {
+                                "included_applications": [],
+                                "excluded_applications": [],
+                                "included_user_actions": [
+                                    "urn:user:registersecurityinfo"
+                                ]
+                            },
+                            "user_conditions": {
+                                "included_groups": [],
+                                "excluded_groups": [],
+                                "included_users": [
+                                    "All"
+                                ],
+                                "excluded_users": [],
+                                "included_roles": [],
+                                "excluded_roles": []
+                            },
+                            "client_app_types": [
+                                "all"
+                            ],
+                            "user_risk_levels": [],
+                            "sign_in_risk_levels": []
+                        },
+                        "session_controls": {
+                            "persistent_browser": {
+                                "is_enabled": false,
+                                "mode": "always"
+                            },
+                            "sign_in_frequency": {
+                                "is_enabled": false
+                            }
+                        },
+                        "grant_controls": {
+                            "built_in_controls": [
+                                "block"
+                            ],
+                            "operator": "OR"
+                        },
+                        "state": "enabled"
+                    },
+                    "c77ad74f-2740-4cae-a3b2-852bb34a45f6": {
+                        "id": "c77ad74f-2740-4cae-a3b2-852bb34a45f6",
+                        "display_name": "Multifactor authentication for Microsoft partners and vendors",
+                        "conditions": {
+                            "application_conditions": {
+                                "included_applications": [
+                                    "All"
+                                ],
+                                "excluded_applications": [],
+                                "included_user_actions": []
+                            },
+                            "user_conditions": {
+                                "included_groups": [],
+                                "excluded_groups": [],
+                                "included_users": [
+                                    "All"
+                                ],
+                                "excluded_users": [
+                                    "13be9a5b-1488-4654-913b-c1fecced5fa7"
+                                ],
+                                "included_roles": [],
+                                "excluded_roles": [
+                                    "d29b2b05-8046-44ba-8758-1e26182fcf32"
+                                ]
+                            },
+                            "client_app_types": [
+                                "all"
+                            ],
+                            "user_risk_levels": [],
+                            "sign_in_risk_levels": []
+                        },
+                        "session_controls": {
+                            "persistent_browser": {
+                                "is_enabled": false,
+                                "mode": "always"
+                            },
+                            "sign_in_frequency": {
+                                "is_enabled": false
+                            }
+                        },
+                        "grant_controls": {
+                            "built_in_controls": [
+                                "mfa"
+                            ],
+                            "operator": "OR"
+                        },
+                        "state": "enabled"
+                    }
+                }
+            },
+            "group": {
+                "name": "entra"
+            },
+            "labels": [],
+            "name": "Secure password change on high user risk for Microsoft partners and vendors",
+            "type": "Conditional Access Policy",
+            "uid": "d98328d4-c4ba-4de8-bc53-1d71faf0c10e"
+        }
+    ],
+    "category_name": "Findings",
+    "class_name": "Detection Finding",
+    "cloud": {
+        "account": {
+            "name": "scarecrow.tw",
+            "type": "Other",
+            "type_id": 99,
+            "uid": "1708f51f-0264-4859-8eef-de250a7d07fd",
+            "labels": []
+        },
+        "org": {},
+        "provider": "m365",
+        "region": "global"
+    },
+    "remediation": {
+        "desc": "Enable multifactor authentication for all users in the Microsoft 365 tenant. Ensure users register at least one strong second-factor authentication method, such as Microsoft Authenticator, SMS codes, or phone calls. Educate users on the importance of MFA and provide clear instructions for enrollment to minimize disruptions.",
+        "references": [
+            "https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-enable-azure-mfa"
+        ]
+    },
+    "risk_details": "Without multifactor authentication (MFA), users are at a higher risk of account compromise due to credential theft, phishing, or brute-force attacks. A single-factor authentication method, such as passwords, is often insufficient to protect against modern cyber threats.",
+    "time": 1770168489,
+    "time_dt": "2026-02-04T09:28:09.310948",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create",
+    "category_uid": 2,
+    "class_uid": 2004
+}]
